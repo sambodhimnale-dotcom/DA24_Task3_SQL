@@ -1,0 +1,1506 @@
+author_id,FirstName,LastName,city,book_id
+2,Harper,Lee,Monroeville,102
+3,George,Orwell,London,103
+4,Jane,Austen,Steventon,104
+5,Gabriel,Garcia Marquez,Aracataca,105
+6,Toni,Morrison,Lorain,106
+7,Leo,Tolstoy,Yasnaya Polyana,107
+8,Virginia,Woolf,London,108
+9,Aldous,Huxley,Godalming,109
+10,Ernest,Hemingway,Oak Park,110
+11,Mary,Shelley,London,111
+12,Herman,Melville,New York,112
+13,Oscar,Wilde,Dublin,113
+14,Charles,Dickens,Portsmouth,114
+15,T.S.,Eliot,St. Louis,115
+16,James,Joyce,Dublin,116
+17,Albert,Camus,Mondovi,117
+18,Franz,Kafka,Prague,118
+19,J.D.,Salinger,New York,119
+20,Ray,Bradbury,Waukegan,120
+21,J.R.R.,Tolkien,Bloemfontein,121
+22,C.S.,Lewis,Belfast,122
+23,Agatha,Christie,Torquay,123
+24,Arthur Conan,Doyle,Edinburgh,124
+25,William,Shakespeare,Stratford-upon-Avon,125
+26,Mark,Twain,Florida,126
+27,Emily,Brontë,Thornton,127
+28,Charlotte,Brontë,Thornton,128
+29,Victor,Hugo,Besançon,129
+30,Alexandre,Dumas,Villers-Cotterêts,130
+31,Edgar Allan,Poe,Boston,131
+32,Fyodor,Dostoyevsky,Moscow,132
+33,H.G.,Wells,Bromley,133
+34,Jules,Verne,Nantes,134
+35,D.H.,Lawrence,Eastwood,135
+36,E.M.,Forster,London,136
+37,Chinua,Achebe,Ogidi,137
+38,Zora Neale,Hurston,Notasulga,138
+39,Margaret,Atwood,Ottawa,139
+40,Khaled,Hosseini,Kabul,140
+41,Isabel,Allende,Lima,141
+42,Haruki,Murakami,Kyoto,142
+43,Paulo,Coelho,Rio de Janeiro,143
+44,Neil,Gaiman,Portchester,144
+45,Stephen,King,Portland,145
+46,Octavia E.,Butler,Pasadena,146
+47,Kurt,Vonnegut,Indianapolis,147
+48,Philip K.,Dick,Chicago,148
+49,Isaac,Asimov,Petrovichi,149
+50,Ursula K.,Le Guin,Berkeley,150
+51,Ayn,Rand,St. Petersburg,151
+52,George R.R.,Martin,Bayonne,152
+53,Maya,Angelou,St. Louis,153
+54,Langston,Hughes,Joplin,154
+55,Alice,Walker,Eatonton,155
+56,Toni,Cade Bambara,New York,156
+57,Richard,Wright,Roxie,157
+58,Jack,Kerouac,Lowell,158
+59,Allen,Ginsberg,Newark,159
+60,William S.,Burroughs,St. Louis,160
+61,Simone de,Beauvoir,Paris,161
+62,Jean-Paul,Sartre,Paris,162
+63,Hermann,Hesse,Calw,163
+64,Henry,Miller,New York,164
+65,Anaïs,Nin,Neuilly-sur-Seine,165
+66,Ken,Kesey,La Junta,166
+67,Joseph,Heller,Brooklyn,167
+68,Hunter S.,Thompson,Louisville,168
+69,Gillian,Flynn,Kansas City,169
+70,Paula,Hawkins,Salisbury,170
+71,Liane,Moriarty,Sydney,171
+72,John,Grisham,Jonesboro,172
+73,Dan,Brown,Exeter,173
+74,David,Baldacci,Richmond,174
+75,Jeffery,Deaver,Troy,175
+76,Harlan,Coben,Newark,176
+77,Lee,Child,Coventry,177
+78,Michael,Connelly,Philadelphia,178
+79,Robert,Ludlum,New York,179
+80,Tom,Clancy,Baltimore,180
+81,Sue,Grafton,Louisville,181
+82,Nevada,Barr,Winchester,182
+83,Patricia,Cornwell,Miami,183
+84,Dennis,Lehane,Boston,184
+85,Stieg,Larsson,Skelleftehamn,185
+86,Suzanne,Collins,Hartford,186
+87,Veronica,Roth,New York,187
+88,Rick,Riordan,San Antonio,188
+89,Cassandra,Clare,Tehran,189
+90,Sarah J.,Maas,New York,190
+91,Leigh,Bardugo,Jerusalem,191
+92,Holly,Black,West Long Branch,192
+93,George,Orwell,Motihari,193
+94,Edith,Wharton,New York,194
+95,Henry,James,New York,195
+96,Kate,Chopin,St. Louis,196
+97,Jack,London,San Francisco,197
+98,Louisa May,Alcott,Germantown,198
+99,Robert Louis,Stevenson,Edinburgh,199
+100,Daniel,Defoe,London,200
+101,Jonathan,Swift,Dublin,201
+102,Voltaire,Paris,202,
+103,Jean-Jacques,Rousseau,Geneva,203
+104,Denis,Diderot,Langres,204
+105,Johann Wolfgang von,Goethe,Frankfurt,205
+106,Friedrich,Schiller,Marbach,206
+107,Homer,Smyrna,Athens,207
+108,Virgil,Andes,Mantua,208
+109,Dante,Alighieri,Florence,209
+110,Geoffrey,Chaucer,London,210
+111,Miguel de,Cervantes,Alcalá de Henares,211
+112,Molière,Paris,Paris,212
+113,John,Milton,London,213
+114,Jonathan,Swift,Dublin,214
+115,Samuel,Johnson,Lichfield,215
+116,Laurence,Sterne,Clonmel,216
+117,Oliver,Goldsmith,Pallas,217
+118,Henry,Fielding,Sharpham,218
+119,Tobias,Smollett,Cardross,219
+120,Ann,Radcliffe,London,220
+121,Matthew,Lewis,London,221
+122,Walter,Scott,Edinburgh,222
+123,Lord,Byron,London,223
+124,Percy Bysshe,Shelley,Horsham,224
+125,John,Keats,London,225
+126,Samuel Taylor,Coleridge,Ottery St Mary,226
+127,William,Wordsworth,Cockermouth,227
+128,Alfred,Tennyson,Somersby,228
+129,Robert,Browning,Camberwell,229
+130,Elizabeth Barrett,Browning,Durham,230
+131,Charles,Baudelaire,Paris,231
+132,Gustave,Flaubert,Rouen,232
+133,Émile,Zola,Paris,233
+134,Guy de,Maupassant,Dieppe,234
+135,Leo,Tolstoy,Yasnaya Polyana,235
+136,Fyodor,Dostoyevsky,Moscow,236
+137,Anton,Chekhov,Taganrog,237
+138,Ivan,Turgenev,Oryol,238
+139,Nikolai,Gogol,Velyki Sorochyntsi,239
+140,Henrik,Ibsen,Skien,240
+141,August,Strindberg,Stockholm,241
+142,George Bernard,Shaw,Dublin,242
+143,J.M.,Barrie,Kirriemuir,243
+144,Joseph,Conrad,Berdyczów,244
+145,E.M.,Forster,London,245
+146,D.H.,Lawrence,Eastwood,246
+147,Virginia,Woolf,London,247
+148,James,Joyce,Dublin,248
+149,T.S.,Eliot,St. Louis,249
+150,Ezra,Pound,Hailey,250
+151,William,Faulkner,New Albany,251
+152,Ernest,Hemingway,Oak Park,252
+153,F. Scott,Fitzgerald,St. Paul,253
+154,John,Steinbeck,Salinas,254
+155,Richard,Wright,Roxie,255
+156,Zora Neale,Hurston,Notasulga,256
+157,Langston,Hughes,Joplin,257
+158,Countee,Cullen,New York,258
+159,Nella,Larsen,Chicago,259
+160,Claude,McKay,Clarendon,260
+161,E.E.,Cummings,Cambridge,261
+162,Wallace,Stevens,Reading,262
+163,William Carlos,Williams,Rutherford,263
+164,Robert,Frost,San Francisco,264
+165,Marianne,Moore,Kirkwood,265
+166,W.H.,Auden,York,266
+167,Dylan,Thomas,Swansea,267
+168,Elizabeth,Bishop,Worcester,268
+169,Robert,Lowell,Boston,269
+170,Sylvia,Plath,Boston,270
+171,Anne,Sexton,Newton,271
+172,Flannery,O'Connor,Savannah,272
+173,Carson,McCullers,Columbus,273
+174,Eudora,Welty,Jackson,274
+175,Truman,Capote,New Orleans,275
+176,Tennessee,Williams,Columbus,276
+177,Arthur,Miller,New York,277
+178,Eugene,O'Neill,New York,278
+179,Thornton,Wilder,Madison,279
+180,Samuel,Beckett,Dublin,280
+181,Eugène,Ionesco,Slatina,281
+182,Jean,Genet,Paris,282
+183,Albert,Camus,Mondovi,283
+184,Jean-Paul,Sartre,Paris,284
+185,Simone de,Beauvoir,Paris,285
+186,Maurice,Merleau-Ponty,Rochefort,286
+187,Michel,Foucault,Poitiers,287
+188,Jacques,Derrida,El Biar,288
+189,Gilles,Deleuze,Paris,289
+190,Julia,Kristeva,Sliven,290
+191,Umberto,Eco,Alessandria,291
+192,Italo,Calvino,Santiago de Las Vegas,292
+193,Jorge Luis,Borges,Buenos Aires,293
+194,Julio,Cortázar,Brussels,294
+195,Gabriel,García Márquez,Aracataca,295
+196,Mario,Vargas Llosa,Arequipa,296
+197,Carlos,Fuentes,Panamá City,297
+198,Octavio,Paz,Mixcoac,298
+199,Pablo,Neruda,Parral,299
+200,Gabriela,Mistral,Vicuna,300
+201,Naguib,Mahfouz,Cairo,301
+202,Chinua,Achebe,Ogidi,302
+203,Wole,Soyinka,Abeokuta,303
+204,Nadine,Gordimer,Springs,304
+205,J.M.,Coetzee,Cape Town,305
+206,Doris,Lessing,Kermanshah,306
+207,V.S.,Naipaul,Chaguanas,307
+208,Salman,Rushdie,Bombay,308
+209,Kazuo,Ishiguro,Nagasaki,309
+210,Arundhati,Roy,Shillong,310
+211,Jhumpa,Lahiri,London,311
+212,Yann,Martel,Salamanca,312
+213,Margaret,Atwood,Ottawa,313
+214,Alice,Munro,Wingham,314
+215,Michael,Ondaatje,Colombo,315
+216,Robertson,Davies,Thamesville,316
+217,Mordecai,Richler,Montreal,317
+218,Philip,Roth,Newark,318
+219,Saul,Bellow,Lachine,319
+220,Bernard,Malamud,New York,320
+221,John,Updike,Reading,321
+222,Joyce Carol,Oates,Lockport,322
+223,Toni,Morrison,Lorain,323
+224,Cormac,McCarthy,Providence,324
+225,Don,DeLillo,New York,325
+226,Thomas,Pynchon,Glen Cove,326
+227,Jeffrey,Eugenides,Detroit,327
+228,Jonathan,Franzen,Western Springs,328
+229,Zadie,Smith,London,329
+230,Ian,McEwan,Aldershot,330
+231,Julian,Barnes,Leicester,331
+232,Martin,Amis,Oxford,332
+233,Graham,Greene,Berkhamsted,333
+234,Evelyn,Waugh,Hampstead,334
+235,George,Orwell,Motihari,335
+236,Aldous,Huxley,Godalming,336
+237,P.G.,Wodehouse,Guildford,337
+238,J.R.R.,Tolkien,Bloemfontein,338
+239,C.S.,Lewis,Belfast,339
+240,Terry,Pratchett,Beaconsfield,340
+241,Neil,Gaiman,Portchester,341
+242,Ursula K.,Le Guin,Berkeley,342
+243,Octavia E.,Butler,Pasadena,343
+244,Philip K.,Dick,Chicago,344
+245,Isaac,Asimov,Petrovichi,345
+246,Robert A.,Heinlein,Butler,346
+247,Arthur C.,Clarke,Minehead,347
+248,Frank,Herbert,Tacoma,348
+249,William,Gibson,Conway,349
+250,Neal,Stephenson,Fort Meade,350
+251,Lois,McMaster Bujold,Columbus,351
+252,Orson Scott,Card,Richland,352
+253,Ray,Bradbury,Waukegan,353
+254,Kurt,Vonnegut,Indianapolis,354
+255,Michael,Crichton,Chicago,355
+256,Stephen,King,Portland,356
+257,Dean,Koontz,Everett,357
+258,Clive,Barker,Liverpool,358
+259,Peter,Straub,Milwaukee,359
+260,Anne,Rice,New Orleans,360
+261,Shirley,Jackson,Washington,361
+262,H.P.,Lovecraft,Providence,362
+263,Edgar Allan,Poe,Boston,363
+264,Bram,Stoker,Clontarf,364
+265,Mary,Shelley,London,365
+266,Gothic,Author 1,London,366
+267,Gothic,Author 2,Edinburgh,367
+268,Gothic,Author 3,Dublin,368
+269,Mystery,Author 1,New York,369
+270,Mystery,Author 2,London,370
+271,Agatha,Christie,Torquay,371
+272,Arthur Conan,Doyle,Edinburgh,372
+273,Dorothy L.,Sayers,Oxford,373
+274,Raymond,Chandler,Chicago,374
+275,Dashiell,Hammett,St. Mary's County,375
+276,P.D.,James,Oxford,376
+277,Ruth,Rendell,London,377
+278,Val,McDermid,Kirkcaldy,378
+279,Tana,French,Vermont,379
+280,Gillian,Flynn,Kansas City,380
+281,Paula,Hawkins,Salisbury,381
+282,Lee,Child,Coventry,382
+283,Michael,Connelly,Philadelphia,383
+284,Dennis,Lehane,Boston,384
+285,Robert,Galbraith,Bristol,385
+286,J.K.,Rowling,Yate,386
+287,E.B.,White,Mount Vernon,387
+288,A.A.,Milne,London,388
+289,Beatrix,Potter,Kensington,389
+290,Dr.,Seuss,Springfield,390
+291,Roald,Dahl,Llandaff,391
+292,Shel,Silverstein,Chicago,392
+293,Maurice,Sendak,Brooklyn,393
+294,Beverly,Cleary,McMinnville,394
+295,Judy,Blume,Elizabeth,395
+296,Madeleine,L'Engle,New York,396
+297,Lois,Lowry,Honolulu,397
+298,Katherine,Paterson,Jingjiang,398
+299,Cynthia,Voigt,Boston,399
+300,S.E.,Hinton,Tulsa,400
+301,Christopher,Paolini,Southern California,401
+302,Tamora,Pierce,South Connellsville,402
+303,Garth,Nix,Brisbane,403
+304,Eoin,Colfer,Wexford,404
+305,Rick,Riordan,San Antonio,405
+306,Suzanne,Collins,Hartford,406
+307,Veronica,Roth,New York,407
+308,Scott,Westerfeld,Texas,408
+309,Holly,Black,West Long Branch,409
+310,Cassandra,Clare,Tehran,410
+311,Sarah J.,Maas,New York,411
+312,Leigh,Bardugo,Jerusalem,412
+313,Pierce,Brown,Denver,413
+314,Naomi,Novik,New York,414
+315,N.K.,Jemisin,Iowa City,415
+316,Tamsyn,Muir,Howick,416
+317,R.F.,Kuang,Guangzhou,417
+318,V.E.,Schwab,Los Angeles,418
+319,Brandon,Sanderson,Lincoln,419
+320,Patrick,Rothfuss,Madison,420
+321,Robert,Jordan,Charleston,421
+322,Terry,Goodkind,Omaha,422
+323,Robin,Hobb,Oakhaven,423
+324,Guy Gavriel,Kay,Saskatchewan,424
+325,Tad,Williams,San Jose,425
+326,Raymond E.,Feist,Los Angeles,426
+327,David,Eddings,Spokane,427
+328,Stephen R.,Donaldson,Cleveland,428
+329,Melanie,Rawn,Cologne,429
+330,Anne,McCaffrey,Boston,430
+331,Mercedes,Lackey,Chicago,431
+332,C.J.,Cherryh,St. Louis,432
+333,Elizabeth,Moon,McLean,433
+334,Lois,McMaster Bujold,Columbus,434
+335,David,Weber,Cleveland,435
+336,John,Ringo,Miami,436
+337,S.M.,Stirling,France,437
+338,Jerry,Pournelle,Shreveport,438
+339,Larry,Niven,Los Angeles,439
+340,Poul,Anderson,Bristol,440
+341,Roger,Zelazny,Cleveland,441
+342,Samuel R.,Delany,New York,442
+343,Harlan,Ellison,Cleveland,443
+344,Clifford D.,Simak,Millville,444
+345,Frederik,Pohl,New York,445
+346,James,Blish,East Orange,446
+347,Theodore,Sturgeon,Staten Island,447
+348,A.E.,van Vogt,Manitoba,448
+349,Philip,Jose Farmer,North Terre Haute,449
+350,Jack,Vance,San Francisco,450
+351,Fritz,Leiber,Chicago,451
+352,Robert E.,Howard,Peaster,452
+353,L. Sprague,de Camp,New York,453
+354,Michael,Moorcock,London,454
+355,Karl,Wagner,Knoxville,455
+356,C.L.,Moore,Indianapolis,456
+357,Leigh,Brackett,Los Angeles,457
+358,Marion,Zimmer Bradley,Albany,458
+359,Andre,Norton,Cleveland,459
+360,Joanna,Russ,New York,460
+361,Vonda N.,McIntyre,Louisville,461
+362,Connie,Willis,Denver,462
+363,Nancy,Kress,Buffalo,463
+364,C.J.,Cherryh,St. Louis,464
+365,Lois,McMaster Bujold,Columbus,465
+366,Sheri S.,Tepper,Littleton,466
+367,Kage,Baker,Hollywood,467
+368,Tananarive,Due,Hollywood,468
+369,Walter,Mosley,Los Angeles,469
+370,Chester,Himes,Jefferson City,470
+371,Ross,Macdonald,Oakland,471
+372,John D.,MacDonald,Sharon,472
+373,Rex,Stout,Noblesville,473
+374,Erle Stanley,Gardner,Malden,474
+375,Mickey,Spillane,New York,475
+376,Jim,Thompson,Anadarko,476
+377,James M.,Cain,Annapolis,477
+378,Cornell,Woolrich,New York,478
+379,Patricia,Highsmith,Fort Worth,479
+380,Ed,McBain,New York,480
+381,Tony,Hillerman,Sacred Heart,481
+382,James,Lee Burke,New Iberia,482
+383,Sara,Paretsky,Chicago,483
+384,Sue,Grafton,Louisville,484
+385,Marcia,Muller,Detroit,485
+386,Nevada,Barr,Winchester,486
+387,Laura,Lippman,Baltimore,487
+388,Dennis,Lehane,Boston,488
+389,Harlan,Coben,Newark,489
+390,Linwood,Barclay,Connecticut,490
+391,Lisa,Gardner,Hillsboro,491
+392,Tess,Gerritsen,San Diego,492
+393,Karin,Slaughter,Covington,493
+394,Mo,Hayder,Essex,494
+395,Stuart,MacBride,Dumbarton,495
+396,Ian,Rankin,Cardenden,496
+397,Peter,Robinson,Leeds,497
+398,Reginald,Hill,Harrowgate,498
+399,Colin,Dexter,Stow-on-the-Wold,499
+400,P.D.,James,Oxford,500
+401,Ruth,Rendell,London,501
+402,Ngaio,Marsh,Christchurch,502
+403,Margery,Allingham,London,503
+404,Dorothy L.,Sayers,Oxford,504
+405,Josephine,Tey,Inverness,505
+406,Ellis,Peters,Shrewsbury,506
+407,Lindsey,Davis,Birmingham,507
+408,Steven,Saylor,Texas,508
+409,Iain,Pears,Coventry,509
+410,Donna,Leon,New Jersey,510
+411,Andrea,Camilleri,Porto Empedocle,511
+412,Fred,Vargas,Paris,512
+413,Georges,Simenon,Liège,513
+414,Maj,Sjöwall,Stockholm,514
+415,Per,Wahlöö,Gothenburg,515
+416,Henning,Mankell,Stockholm,516
+417,Stieg,Larsson,Skelleftehamn,517
+418,Jo,Nesbø,Oslo,518
+419,Camilla,Läckberg,Fjällbacka,519
+420,Jussi,Adler-Olsen,Copenhagen,520
+421,Arnaldur,Indriðason,Reykjavík,521
+422,Torkil,Damhaug,Oslo,522
+423,Søren,Sveistrup,Copenhagen,523
+424,Ake,Edwardson,Gothenburg,524
+425,Kjell,Ola Dahl,Gjøvik,525
+426,Håkan,Nesser,Kumla,526
+427,Rosamund,Pilkcher,Lelant,527
+428,Maeve,Binchy,Dalkey,528
+429,Marian,Keyes,Cork,529
+430,Cecelia,Ahern,Dublin,530
+431,Jojo,Moyes,London,531
+432,Nicholas,Sparks,Omaha,532
+433,Danielle,Steel,New York,533
+434,Nora,Roberts,Silver Spring,534
+435,Debbie,Macomber,Yakima,535
+436,Elin,Hilderbrand,New York,536
+437,Kristin,Hannah,California,537
+438,Lisa,See,Paris,538
+439,Amy,Tan,Oakland,539
+440,Jodi,Picoult,New York,540
+441,Liane,Moriarty,Sydney,541
+442,Paula,Hawkins,Salisbury,542
+443,Gillian,Flynn,Kansas City,543
+444,A.J.,Finn,New York,544
+445,Megan,Miranda,Lincoln,545
+446,Shari,Lapena,Toronto,546
+447,B.A.,Paris,Paris,547
+448,Jane,Corry,London,548
+449,Clare,Mackintosh,Edinburgh,549
+450,Fiona,Barton,London,550
+451,S.J.,Watson,Wolverhampton,551
+452,Gail,Honeyman,Perth,552
+453,Eleanor,Catton,London,553
+454,Anne,Tyler,Minneapolis,554
+455,Elizabeth,Strout,Portland,555
+456,Marilynne,Robinson,Sandpoint,556
+457,Colm,Tóibín,Enniscorthy,557
+458,Roddy,Doyle,Dublin,558
+459,Sebastian,Faulks,Donnington,559
+460,Louis de,Bernières,London,560
+461,Ian,McEwan,Aldershot,561
+462,Julian,Barnes,Leicester,562
+463,Martin,Amis,Oxford,563
+464,Zadie,Smith,London,564
+465,David,Mitchell,Southport,565
+466,Hari,Kunzru,London,566
+467,Monica,Ali,Dhaka,567
+468,Andrea,Levy,London,568
+469,Naomi,Alderman,London,569
+470,Esi,Edugyan,Calgary,570
+471,Lisa,Taddeo,New Jersey,571
+472,Sally,Rooney,Castlebar,572
+473,Naoise,Dolan,Dublin,573
+474,Douglas,Stuart,Glasgow,574
+475,Bernardine,Evaristo,London,575
+476,Yaa,Gyasi,Mampong,576
+477,Brit,Bennett,Long Beach,577
+478,Raven,Leilani,New York,578
+479,Roxane,Gay,Omaha,579
+480,Ta-Nehisi,Coates,Baltimore,580
+481,Jesmyn,Ward,Delisle,581
+482,Colson,Whitehead,New York,582
+483,Ocean,Vuong,Ho Chi Minh City,583
+484,Tommy,Orange,Oakland,584
+485,Rebecca,Makkai,Chicago,585
+486,Madeline,Miller,Boston,586
+487,Téa,Obreht,Belgrade,587
+488,Karen,Russell,Miami,588
+489,Lauren,Groff,Cooperstown,589
+490,Ottessa,Moshfegh,Boston,590
+491,Anthony,Doerr,Cleveland,591
+492,Richard,Powers,Evanston,592
+493,Jennifer,Egan,Chicago,593
+494,George,Saunders,Amarillo,594
+495,Elizabeth,Gilbert,Waterbury,595
+496,Cheryl,Strayed,Spokane,596
+497,Jon,Krakauer,Corvallis,597
+498,Bill,Bryson,Des Moines,598
+499,Michael,Pollan,Long Island,599
+500,Malcolm,Gladwell,Fareham,600
+501,Yuval Noah,Harari,Kiryat Ata,601
+502,Siddhartha,Mukherjee,New Delhi,602
+503,Atul,Gawande,Brooklyn,603
+504,Carl,Sagan,Brooklyn,604
+505,Stephen,Hawking,Oxford,605
+506,Neil deGrasse,Tyson,New York,606
+507,Sam,Harris,Los Angeles,607
+508,Richard,Dawkins,Nairobi,608
+509,Christopher,Hitchens,Portsmouth,609
+510,Daniel,Dennett,Boston,610
+511,Steven,Pinker,Montreal,611
+512,Jared,Diamond,Boston,612
+513,Bill,Gates,Seattle,613
+514,Walter,Isaacson,New Orleans,614
+515,Doris,Kearns Goodwin,New York,615
+516,Ron,Chernow,Brooklyn,616
+517,David,McCullough,Pittsburgh,617
+518,Stephen E.,Ambrose,Decatur,618
+519,H.W.,Brands,Portland,619
+520,Erik,Larson,Seattle,620
+521,Stacy,Schiff,New York,621
+522,Jon,Meacham,Chattanooga,622
+523,Robert A.,Caro,New York,623
+524,Taylor,Branch,Atlanta,624
+525,David,Halberstam,New York,625
+526,Thomas,Carlyle,Ecclefechan,626
+527,Edward,Gibbon,Putney,627
+528,Herodotus,Halicarnassus,Halicarnassus,628
+529,Thucydides,Halimous,Athens,629
+530,Livy,Patavium,Padua,630
+531,Tacitus,Gallia Narbonensis,Rome,631
+532,Plutarch,Chaeronea,Boeotia,632
+533,Gaius,Suetonius Tranquillus,Rome,633
+534,Will,Durant,North Adams,634
+535,Ariel,Durant,Penza,635
+536,Arnold J.,Toynbee,London,636
+537,Oswald,Spengler,Blankenburg,637
+538,Eric,Hobsbawm,Alexandria,638
+539,E.P.,Thompson,Oxford,639
+540,Peter,Gay,Berlin,640
+541,Simon,Schama,London,641
+542,Niall,Ferguson,Glasgow,642
+543,Tony,Judson,New York,643
+544,Timothy,Snyder,Ohio,644
+545,Jürgen,Osterhammel,Augsburg,645
+546,Barbara W.,Tuchman,New York,646
+547,Dava,Sobel,Bronx,647
+548,Simon,Winchester,London,648
+549,Richard,Feynman,New York,649
+550,Brian,Greene,New York,650
+551,Michio,Kaku,San Jose,651
+552,Carlo,Rovelli,Verona,652
+553,Stephen,Weinberg,New York,653
+554,Murray,Gell-Mann,New York,654
+555,Roger,Penrose,Colchester,655
+556,Kip,Thorne,Logan,656
+557,Lisa,Randall,New York,657
+558,Sean,Carroll,San Rafael,658
+559,Lawrence,Krauss,Cleveland,659
+560,Jim,Baggott,Birmingham,660
+561,Marcus,du Sautoy,London,661
+562,Hannah,Fry,London,662
+563,John,Derbyshire,Northwich,663
+564,Ian,Stewart,Folkestone,664
+565,Matt,Parker,Perth,665
+566,Terence,Tao,Adelaide,666
+567,Cédric,Villani,Brive-la-Gaillarde,667
+568,Simon,Singh,London,668
+569,Ben,Goldacre,London,669
+570,Hans,Rosling,Uppsala,670
+571,Rosalind,Franklin,London,671
+572,Francis,Crick,Northampton,672
+573,James,Watson,Chicago,673
+574,Richard,Dawkins,Nairobi,674
+575,Matt,Ridley,Stannington,675
+576,Desmond,Morris,Purton,676
+577,Jane,Goodall,London,677
+578,Dian,Fossey,San Francisco,678
+579,Birutė,Galdikas,Wiesbaden,679
+580,Frans,de Waal,s-Hertogenbosch,680
+581,Carl,Zimmer,New York,681
+582,Elizabeth,Kolbert,New York,682
+583,Rachel,Carson,Springdale,683
+584,Aldo,Leopold,Burlington,684
+585,Henry David,Thoreau,Concord,685
+586,John,Muir,Dunbar,686
+587,Edward O.,Wilson,Birmingham,687
+588,Jared,Diamond,Boston,688
+589,Yuval Noah,Harari,Kiryat Ata,689
+590,Siddhartha,Mukherjee,New Delhi,690
+591,Atul,Gawande,Brooklyn,691
+592,Paul,Kalanithi,New York,692
+593,Oliver,Sacks,London,693
+594,Abraham,Verghese,Addis Ababa,694
+595,Gabor,Maté,Budapest,695
+596,Deepak,Chopra,New Delhi,696
+597,Andrew,Weil,Philadelphia,697
+598,Eckhart,Tolle,Lünen,698
+599,Pema,Chödrön,New York,699
+600,Thích Nhất,Hạnh,Huế,700
+601,Dalai,Lama,Taktser,701
+602,Alan,Watts,Chislehurst,702
+603,Ram,Dass,Boston,703
+604,Krishnamurti,Madanapalle,Madanapalle,704
+605,Jiddu,Krishnamurti,Madanapalle,705
+606,Joseph,Campbell,New York,706
+607,Mircea,Eliade,Bucharest,707
+608,Carl,Jung,Kesswil,708
+609,Sigmund,Freud,Freiberg,709
+610,Alfred,Adler,Vienna,710
+611,Viktor,Frankl,Vienna,711
+612,Erich,Fromm,Frankfurt,712
+613,Karen,Horney,Hamburg,713
+614,Erik,Erikson,Frankfurt,714
+615,B.F.,Skinner,Susquehanna,715
+616,Carl,Rogers,Oak Park,716
+617,Abraham,Maslow,Brooklyn,717
+618,Jean,Piaget,Neuchâtel,718
+619,Lev,Vygotsky,Orsha,719
+620,Noam,Chomsky,Philadelphia,720
+621,Steven,Pinker,Montreal,721
+622,Daniel,Kahneman,Tel Aviv,722
+623,Amos,Tversky,Haifa,723
+624,Dan,Ariely,New York,724
+625,Richard H.,Thaler,East Orange,725
+626,Daniel,Gilbert,Missoula,726
+627,Malcolm,Gladwell,Fareham,727
+628,Charles,Duhigg,New Haven,728
+629,Cal,Newport,Richmond,729
+630,Ryan,Holiday,Sacramento,730
+631,James,Clear,Hamilton,731
+632,Seth,Godin,Mount Vernon,732
+633,Simon,Sinek,Wimbledon,733
+634,Tony,Robbins,North Hollywood,734
+635,Stephen,Covey,Salt Lake City,735
+636,Dale,Carnegie,Maryville,736
+637,Napoleon,Hill,Pound,737
+638,Jim,Rohn,Yakima,738
+639,Zig,Ziglar,Coffee County,739
+640,Earl,Nightingale,Los Angeles,740
+641,Wayne,Dyer,Detroit,741
+642,Louise,Hay,Los Angeles,742
+643,Byron,Katie,Los Angeles,743
+644,Neale Donald,Walsch,New York,744
+645,Rhonda,Byrne,Melbourne,745
+646,Elizabeth,Gilbert,Waterbury,746
+647,Cheryl,Strayed,Spokane,747
+648,Brene,Brown,San Antonio,748
+649,Glennon,Doyle,Fairfax,749
+650,Pema,Chödrön,New York,750
+651,Deepak,Chopra,New Delhi,751
+652,Eckhart,Tolle,Lünen,752
+653,Ram,Dass,Boston,753
+654,Alan,Watts,Chislehurst,754
+655,Jon,Kabat-Zinn,New York,755
+656,Tara,Brach,Atlanta,756
+657,Jack,Kornfield,Baltimore,757
+658,Sharon,Salzberg,New York,758
+659,Joseph,Goldstein,New York,759
+660,Matthieu,Ricard,Créteil,760
+661,Dalai,Lama,Taktser,761
+662,Thích Nhất,Hạnh,Huế,762
+663,Paulo,Coelho,Rio de Janeiro,763
+664,Khalil,Gibran,Bsharri,764
+665,Hermann,Hesse,Calw,765
+666,Antoine de,Saint-Exupéry,Lyon,766
+667,Richard,Bach,Oak Park,767
+668,Mitch,Albom,Trenton,768
+669,Garth,Stein,Los Angeles,769
+670,Kristin,Hannah,California,770
+671,Jodi,Picoult,New York,771
+672,Liane,Moriarty,Sydney,772
+673,Paula,Hawkins,Salisbury,773
+674,Gillian,Flynn,Kansas City,774
+675,Tana,French,Vermont,775
+676,Lisa,Jewell,London,776
+677,B.A.,Paris,Paris,777
+678,Shari,Lapena,Toronto,778
+679,Mary,Kubica,Chicago,779
+680,JP,Delaney,New York,780
+681,Riley,Sager,Pennsylvania,781
+682,Ruth,Ware,Lewes,782
+683,Alex,Michaelides,Cyprus,783
+684,A.J.,Finn,New York,784
+685,Louise,Penny,Toronto,785
+686,Ann,Cleves,Hereford,786
+687,Peter,May,Glasgow,787
+688,Tess,Gerritsen,San Diego,788
+689,Karin,Slaughter,Covington,789
+690,Mo,Hayder,Essex,790
+691,Stuart,MacBride,Dumbarton,791
+692,Ian,Rankin,Cardenden,792
+693,Peter,Robinson,Leeds,793
+694,Reginald,Hill,Harrowgate,794
+695,Colin,Dexter,Stow-on-the-Wold,795
+696,P.D.,James,Oxford,796
+697,Ruth,Rendell,London,797
+698,Ngaio,Marsh,Christchurch,798
+699,Margery,Allingham,London,799
+700,Dorothy L.,Sayers,Oxford,800
+701,Josephine,Tey,Inverness,801
+702,Ellis,Peters,Shrewsbury,802
+703,Lindsey,Davis,Birmingham,803
+704,Steven,Saylor,Texas,804
+705,Iain,Pears,Coventry,805
+706,Donna,Leon,New Jersey,806
+707,Andrea,Camilleri,Porto Empedocle,807
+708,Fred,Vargas,Paris,808
+709,Georges,Simenon,Liège,809
+710,Maj,Sjöwall,Stockholm,810
+711,Per,Wahlöö,Gothenburg,811
+712,Henning,Mankell,Stockholm,812
+713,Stieg,Larsson,Skelleftehamn,813
+714,Jo,Nesbø,Oslo,814
+715,Camilla,Läckberg,Fjällbacka,815
+716,Jussi,Adler-Olsen,Copenhagen,816
+717,Arnaldur,Indriðason,Reykjavík,817
+718,Torkil,Damhaug,Oslo,818
+719,Søren,Sveistrup,Copenhagen,819
+720,Ake,Edwardson,Gothenburg,820
+721,Kjell,Ola Dahl,Gjøvik,821
+722,Håkan,Nesser,Kumla,822
+723,Karin,Fossum,Sandefjord,823
+724,Leif GW,Persson,Stockholm,824
+725,Lars,Kepler,Stockholm,825
+726,M. C.,Beaton,Glasgow,826
+727,Alexander,McCall Smith,Bulawayo,827
+728,Peter,James,Brighton,828
+729,Mark,Billingham,Birmingham,829
+730,Chris,Ryan,Rowlands Gill,830
+731,Andy,McNab,London,831
+732,Brad,Thor,Chicago,832
+733,Vince,Flynn,St. Paul,833
+734,Brad,Taylor,New York,834
+735,Jack,Carr,California,835
+736,Ben,Cozzi,New York,836
+737,Gregg,Hurwitz,San Francisco,837
+738,Barry,Eisler,New Jersey,838
+739,Lee,Child,Coventry,839
+740,Michael,Connelly,Philadelphia,840
+741,Dennis,Lehane,Boston,841
+742,Robert,Galbraith,Bristol,842
+743,Gillian,Flynn,Kansas City,843
+744,Paula,Hawkins,Salisbury,844
+745,Liane,Moriarty,Sydney,845
+746,Jodi,Picoult,New York,846
+747,Kristin,Hannah,California,847
+748,Elin,Hilderbrand,New York,848
+749,Danielle,Steel,New York,849
+750,Nora,Roberts,Silver Spring,850
+751,Debbie,Macomber,Yakima,851
+752,Rosamund,Pilkcher,Lelant,852
+753,Maeve,Binchy,Dalkey,853
+754,Marian,Keyes,Cork,854
+755,Cecelia,Ahern,Dublin,855
+756,Jojo,Moyes,London,856
+757,Nicholas,Sparks,Omaha,857
+758,Alice,Hoffman,New York,858
+759,Sarah,Addison Allen,Asheville,859
+760,Barbara,Kingsolver,Annapolis,860
+761,Ann,Patchett,Los Angeles,861
+762,Elizabeth,Strout,Portland,862
+763,Marilynne,Robinson,Sandpoint,863
+764,Colm,Tóibín,Enniscorthy,864
+765,Roddy,Doyle,Dublin,865
+766,Sebastian,Faulks,Donnington,866
+767,Louis de,Bernières,London,867
+768,Ian,McEwan,Aldershot,868
+769,Julian,Barnes,Leicester,869
+770,Martin,Amis,Oxford,870
+771,Zadie,Smith,London,871
+772,David,Mitchell,Southport,872
+773,Hari,Kunzru,London,873
+774,Monica,Ali,Dhaka,874
+775,Andrea,Levy,London,875
+776,Naomi,Alderman,London,876
+777,Esi,Edugyan,Calgary,877
+778,Lisa,Taddeo,New Jersey,878
+779,Sally,Rooney,Castlebar,879
+780,Naoise,Dolan,Dublin,880
+781,Douglas,Stuart,Glasgow,881
+782,Bernardine,Evaristo,London,882
+783,Yaa,Gyasi,Mampong,883
+784,Brit,Bennett,Long Beach,884
+785,Raven,Leilani,New York,885
+786,Roxane,Gay,Omaha,886
+787,Ta-Nehisi,Coates,Baltimore,887
+788,Jesmyn,Ward,Delisle,888
+789,Colson,Whitehead,New York,889
+790,Ocean,Vuong,Ho Chi Minh City,890
+791,Tommy,Orange,Oakland,891
+792,Rebecca,Makkai,Chicago,892
+793,Madeline,Miller,Boston,893
+794,Téa,Obreht,Belgrade,894
+795,Karen,Russell,Miami,895
+796,Lauren,Groff,Cooperstown,896
+797,Ottessa,Moshfegh,Boston,897
+798,Anthony,Doerr,Cleveland,898
+799,Richard,Powers,Evanston,899
+800,Jennifer,Egan,Chicago,900
+801,George,Saunders,Amarillo,901
+802,Elizabeth,Gilbert,Waterbury,902
+803,Cheryl,Strayed,Spokane,903
+804,Jon,Krakauer,Corvallis,904
+805,Bill,Bryson,Des Moines,905
+806,Michael,Pollan,Long Island,906
+807,Malcolm,Gladwell,Fareham,907
+808,Yuval Noah,Harari,Kiryat Ata,908
+809,Siddhartha,Mukherjee,New Delhi,909
+810,Atul,Gawande,Brooklyn,910
+811,Paul,Kalanithi,New York,911
+812,Oliver,Sacks,London,912
+813,Abraham,Verghese,Addis Ababa,913
+814,Gabor,Maté,Budapest,914
+815,Deepak,Chopra,New Delhi,915
+816,Andrew,Weil,Philadelphia,916
+817,Eckhart,Tolle,Lünen,917
+818,Pema,Chödrön,New York,918
+819,Thích Nhất,Hạnh,Huế,919
+820,Dalai,Lama,Taktser,920
+821,Alan,Watts,Chislehurst,921
+822,Ram,Dass,Boston,922
+823,Krishnamurti,Madanapalle,Madanapalle,923
+824,Jiddu,Krishnamurti,Madanapalle,924
+825,Joseph,Campbell,New York,925
+826,Mircea,Eliade,Bucharest,926
+827,Carl,Jung,Kesswil,927
+828,Sigmund,Freud,Freiberg,928
+829,Alfred,Adler,Vienna,929
+830,Viktor,Frankl,Vienna,930
+831,Erich,Fromm,Frankfurt,931
+832,Karen,Horney,Hamburg,932
+833,Erik,Erikson,Frankfurt,933
+834,B.F.,Skinner,Susquehanna,934
+835,Carl,Rogers,Oak Park,935
+836,Abraham,Maslow,Brooklyn,936
+837,Jean,Piaget,Neuchâtel,937
+838,Lev,Vygotsky,Orsha,938
+839,Noam,Chomsky,Philadelphia,939
+840,Steven,Pinker,Montreal,940
+841,Daniel,Kahneman,Tel Aviv,941
+842,Amos,Tversky,Haifa,942
+843,Dan,Ariely,New York,943
+844,Richard H.,Thaler,East Orange,944
+845,Daniel,Gilbert,Missoula,945
+846,Malcolm,Gladwell,Fareham,946
+847,Charles,Duhigg,New Haven,947
+848,Cal,Newport,Richmond,948
+849,Ryan,Holiday,Sacramento,949
+850,James,Clear,Hamilton,950
+851,Seth,Godin,Mount Vernon,951
+852,Simon,Sinek,Wimbledon,952
+853,Tony,Robbins,North Hollywood,953
+854,Stephen,Covey,Salt Lake City,954
+855,Dale,Carnegie,Maryville,955
+856,Napoleon,Hill,Pound,956
+857,Jim,Rohn,Yakima,957
+858,Zig,Ziglar,Coffee County,958
+859,Earl,Nightingale,Los Angeles,959
+860,Wayne,Dyer,Detroit,960
+861,Louise,Hay,Los Angeles,961
+862,Byron,Katie,Los Angeles,962
+863,Neale Donald,Walsch,New York,963
+864,Rhonda,Byrne,Melbourne,964
+865,Elizabeth,Gilbert,Waterbury,965
+866,Cheryl,Strayed,Spokane,966
+867,Brene,Brown,San Antonio,967
+868,Glennon,Doyle,Fairfax,968
+869,Pema,Chödrön,New York,969
+870,Deepak,Chopra,New Delhi,970
+871,Eckhart,Tolle,Lünen,971
+872,Ram,Dass,Boston,972
+873,Alan,Watts,Chislehurst,973
+874,Jon,Kabat-Zinn,New York,974
+875,Tara,Brach,Atlanta,975
+876,Jack,Kornfield,Baltimore,976
+877,Sharon,Salzberg,New York,977
+878,Joseph,Goldstein,New York,978
+879,Matthieu,Ricard,Créteil,979
+880,Dalai,Lama,Taktser,980
+881,Thích Nhất,Hạnh,Huế,981
+882,Paulo,Coelho,Rio de Janeiro,982
+883,Khalil,Gibran,Bsharri,983
+884,Hermann,Hesse,Calw,984
+885,Antoine de,Saint-Exupéry,Lyon,985
+886,Richard,Bach,Oak Park,986
+887,Mitch,Albom,Trenton,987
+888,Garth,Stein,Los Angeles,988
+889,Kristin,Hannah,California,989
+890,Jodi,Picoult,New York,990
+891,Liane,Moriarty,Sydney,991
+892,Paula,Hawkins,Salisbury,992
+893,Gillian,Flynn,Kansas City,993
+894,Tana,French,Vermont,994
+895,Lisa,Jewell,London,995
+896,B.A.,Paris,Paris,996
+897,Shari,Lapena,Toronto,997
+898,Mary,Kubica,Chicago,998
+899,JP,Delaney,New York,999
+900,Riley,Sager,Pennsylvania,1000
+901,Ruth,Ware,Lewes,1001
+902,Alex,Michaelides,Cyprus,1002
+903,A.J.,Finn,New York,1003
+904,Louise,Penny,Toronto,1004
+905,Ann,Cleves,Hereford,1005
+906,Peter,May,Glasgow,1006
+907,Tess,Gerritsen,San Diego,1007
+908,Karin,Slaughter,Covington,1008
+909,Mo,Hayder,Essex,1009
+910,Stuart,MacBride,Dumbarton,1010
+911,Ian,Rankin,Cardenden,1011
+912,Peter,Robinson,Leeds,1012
+913,Reginald,Hill,Harrowgate,1013
+914,Colin,Dexter,Stow-on-the-Wold,1014
+915,P.D.,James,Oxford,1015
+916,Ruth,Rendell,London,1016
+917,Ngaio,Marsh,Christchurch,1017
+918,Margery,Allingham,London,1018
+919,Dorothy L.,Sayers,Oxford,1019
+920,Josephine,Tey,Inverness,1020
+921,Ellis,Peters,Shrewsbury,1021
+922,Lindsey,Davis,Birmingham,1022
+923,Steven,Saylor,Texas,1023
+924,Iain,Pears,Coventry,1024
+925,Donna,Leon,New Jersey,1025
+926,Andrea,Camilleri,Porto Empedocle,1026
+927,Fred,Vargas,Paris,1027
+928,Georges,Simenon,Liège,1028
+929,Maj,Sjöwall,Stockholm,1029
+930,Per,Wahlöö,Gothenburg,1030
+931,Henning,Mankell,Stockholm,1031
+932,Stieg,Larsson,Skelleftehamn,1032
+933,Jo,Nesbø,Oslo,1033
+934,Camilla,Läckberg,Fjällbacka,1034
+935,Jussi,Adler-Olsen,Copenhagen,1035
+936,Arnaldur,Indriðason,Reykjavík,1036
+937,Torkil,Damhaug,Oslo,1037
+938,Søren,Sveistrup,Copenhagen,1038
+939,Ake,Edwardson,Gothenburg,1039
+940,Kjell,Ola Dahl,Gjøvik,1040
+941,Håkan,Nesser,Kumla,1041
+942,Karin,Fossum,Sandefjord,1042
+943,Leif GW,Persson,Stockholm,1043
+944,Lars,Kepler,Stockholm,1044
+945,M. C.,Beaton,Glasgow,1045
+946,Alexander,McCall Smith,Bulawayo,1046
+947,Peter,James,Brighton,1047
+948,Mark,Billingham,Birmingham,1048
+949,Chris,Ryan,Rowlands Gill,1049
+950,Andy,McNab,London,1050
+951,Brad,Thor,Chicago,1051
+952,Vince,Flynn,St. Paul,1052
+953,Brad,Taylor,New York,1053
+954,Jack,Carr,California,1054
+955,Ben,Cozzi,New York,1055
+956,Gregg,Hurwitz,San Francisco,1056
+957,Barry,Eisler,New Jersey,1057
+958,Lee,Child,Coventry,1058
+959,Michael,Connelly,Philadelphia,1059
+960,Dennis,Lehane,Boston,1060
+961,Robert,Galbraith,Bristol,1061
+962,Gillian,Flynn,Kansas City,1062
+963,Paula,Hawkins,Salisbury,1063
+964,Liane,Moriarty,Sydney,1064
+965,Jodi,Picoult,New York,1065
+966,Kristin,Hannah,California,1066
+967,Elin,Hilderbrand,New York,1067
+968,Danielle,Steel,New York,1068
+969,Nora,Roberts,Silver Spring,1069
+970,Debbie,Macomber,Yakima,1070
+971,Rosamund,Pilkcher,Lelant,1071
+972,Maeve,Binchy,Dalkey,1072
+973,Marian,Keyes,Cork,1073
+974,Cecelia,Ahern,Dublin,1074
+975,Jojo,Moyes,London,1075
+976,Nicholas,Sparks,Omaha,1076
+977,Alice,Hoffman,New York,1077
+978,Sarah,Addison Allen,Asheville,1078
+979,Barbara,Kingsolver,Annapolis,1079
+980,Ann,Patchett,Los Angeles,1080
+981,Elizabeth,Strout,Portland,1081
+982,Marilynne,Robinson,Sandpoint,1082
+983,Colm,Tóibín,Enniscorthy,1083
+984,Roddy,Doyle,Dublin,1084
+985,Sebastian,Faulks,Donnington,1085
+986,Louis de,Bernières,London,1086
+987,Ian,McEwan,Aldershot,1087
+988,Julian,Barnes,Leicester,1088
+989,Martin,Amis,Oxford,1089
+990,Zadie,Smith,London,1090
+991,David,Mitchell,Southport,1091
+992,Hari,Kunzru,London,1092
+993,Monica,Ali,Dhaka,1093
+994,Andrea,Levy,London,1094
+995,Naomi,Alderman,London,1095
+996,Esi,Edugyan,Calgary,1096
+997,Lisa,Taddeo,New Jersey,1097
+998,Sally,Rooney,Castlebar,1098
+999,Naoise,Dolan,Dublin,1099
+1000,Douglas,Stuart,Glasgow,1100
+1001,Bernardine,Evaristo,London,1101
+1002,Yaa,Gyasi,Mampong,1102
+1003,Brit,Bennett,Long Beach,1103
+1004,Raven,Leilani,New York,1104
+1005,Roxane,Gay,Omaha,1105
+1006,Ta-Nehisi,Coates,Baltimore,1106
+1007,Jesmyn,Ward,Delisle,1107
+1008,Colson,Whitehead,New York,1108
+1009,Ocean,Vuong,Ho Chi Minh City,1109
+1010,Tommy,Orange,Oakland,1110
+1011,Rebecca,Makkai,Chicago,1111
+1012,Madeline,Miller,Boston,1112
+1013,Téa,Obreht,Belgrade,1113
+1014,Karen,Russell,Miami,1114
+1015,Lauren,Groff,Cooperstown,1115
+1016,Ottessa,Moshfegh,Boston,1116
+1017,Anthony,Doerr,Cleveland,1117
+1018,Richard,Powers,Evanston,1118
+1019,Jennifer,Egan,Chicago,1119
+1020,George,Saunders,Amarillo,1120
+1021,Elizabeth,Gilbert,Waterbury,1121
+1022,Cheryl,Strayed,Spokane,1122
+1023,Jon,Krakauer,Corvallis,1123
+1024,Bill,Bryson,Des Moines,1124
+1025,Michael,Pollan,Long Island,1125
+1026,Malcolm,Gladwell,Fareham,1126
+1027,Yuval Noah,Harari,Kiryat Ata,1127
+1028,Siddhartha,Mukherjee,New Delhi,1128
+1029,Atul,Gawande,Brooklyn,1129
+1030,Paul,Kalanithi,New York,1130
+1031,Oliver,Sacks,London,1131
+1032,Abraham,Verghese,Addis Ababa,1132
+1033,Gabor,Maté,Budapest,1133
+1034,Deepak,Chopra,New Delhi,1134
+1035,Andrew,Weil,Philadelphia,1135
+1036,Eckhart,Tolle,Lünen,1136
+1037,Pema,Chödrön,New York,1137
+1038,Thích Nhất,Hạnh,Huế,1138
+1039,Dalai,Lama,Taktser,1139
+1040,Alan,Watts,Chislehurst,1140
+1041,Ram,Dass,Boston,1141
+1042,Krishnamurti,Madanapalle,Madanapalle,1142
+1043,Jiddu,Krishnamurti,Madanapalle,1143
+1044,Joseph,Campbell,New York,1144
+1045,Mircea,Eliade,Bucharest,1145
+1046,Carl,Jung,Kesswil,1146
+1047,Sigmund,Freud,Freiberg,1147
+1048,Alfred,Adler,Vienna,1148
+1049,Viktor,Frankl,Vienna,1149
+1050,Erich,Fromm,Frankfurt,1150
+1051,Karen,Horney,Hamburg,1151
+1052,Erik,Erikson,Frankfurt,1152
+1053,B.F.,Skinner,Susquehanna,1153
+1054,Carl,Rogers,Oak Park,1154
+1055,Abraham,Maslow,Brooklyn,1155
+1056,Jean,Piaget,Neuchâtel,1156
+1057,Lev,Vygotsky,Orsha,1157
+1058,Noam,Chomsky,Philadelphia,1158
+1059,Steven,Pinker,Montreal,1159
+1060,Daniel,Kahneman,Tel Aviv,1160
+1061,Amos,Tversky,Haifa,1161
+1062,Dan,Ariely,New York,1162
+1063,Richard H.,Thaler,East Orange,1163
+1064,Daniel,Gilbert,Missoula,1164
+1065,Malcolm,Gladwell,Fareham,1165
+1066,Charles,Duhigg,New Haven,1166
+1067,Cal,Newport,Richmond,1167
+1068,Ryan,Holiday,Sacramento,1168
+1069,James,Clear,Hamilton,1169
+1070,Seth,Godin,Mount Vernon,1170
+1071,Simon,Sinek,Wimbledon,1171
+1072,Tony,Robbins,North Hollywood,1172
+1073,Stephen,Covey,Salt Lake City,1173
+1074,Dale,Carnegie,Maryville,1174
+1075,Napoleon,Hill,Pound,1175
+1076,Jim,Rohn,Yakima,1176
+1077,Zig,Ziglar,Coffee County,1177
+1078,Earl,Nightingale,Los Angeles,1178
+1079,Wayne,Dyer,Detroit,1179
+1080,Louise,Hay,Los Angeles,1180
+1081,Byron,Katie,Los Angeles,1181
+1082,Neale Donald,Walsch,New York,1182
+1083,Rhonda,Byrne,Melbourne,1183
+1084,Elizabeth,Gilbert,Waterbury,1184
+1085,Cheryl,Strayed,Spokane,1185
+1086,Brene,Brown,San Antonio,1186
+1087,Glennon,Doyle,Fairfax,1187
+1088,Pema,Chödrön,New York,1188
+1089,Deepak,Chopra,New Delhi,1189
+1090,Eckhart,Tolle,Lünen,1190
+1091,Ram,Dass,Boston,1191
+1092,Alan,Watts,Chislehurst,1192
+1093,Jon,Kabat-Zinn,New York,1193
+1094,Tara,Brach,Atlanta,1194
+1095,Jack,Kornfield,Baltimore,1195
+1096,Sharon,Salzberg,New York,1196
+1097,Joseph,Goldstein,New York,1197
+1098,Matthieu,Ricard,Créteil,1198
+1099,Dalai,Lama,Taktser,1199
+1100,Thích Nhất,Hạnh,Huế,1200
+1101,Paulo,Coelho,Rio de Janeiro,1201
+1102,Khalil,Gibran,Bsharri,1202
+1103,Hermann,Hesse,Calw,1203
+1104,Antoine de,Saint-Exupéry,Lyon,1204
+1105,Richard,Bach,Oak Park,1205
+1106,Mitch,Albom,Trenton,1206
+1107,Garth,Stein,Los Angeles,1207
+1108,Kristin,Hannah,California,1208
+1109,Jodi,Picoult,New York,1209
+1110,Liane,Moriarty,Sydney,1210
+1111,Paula,Hawkins,Salisbury,1211
+1112,Gillian,Flynn,Kansas City,1212
+1113,Tana,French,Vermont,1213
+1114,Lisa,Jewell,London,1214
+1115,B.A.,Paris,Paris,1215
+1116,Shari,Lapena,Toronto,1216
+1117,Mary,Kubica,Chicago,1217
+1118,JP,Delaney,New York,1218
+1119,Riley,Sager,Pennsylvania,1219
+1120,Ruth,Ware,Lewes,1220
+1121,Alex,Michaelides,Cyprus,1221
+1122,A.J.,Finn,New York,1222
+1123,Louise,Penny,Toronto,1223
+1124,Ann,Cleves,Hereford,1224
+1125,Peter,May,Glasgow,1225
+1126,Tess,Gerritsen,San Diego,1226
+1127,Karin,Slaughter,Covington,1227
+1128,Mo,Hayder,Essex,1228
+1129,Stuart,MacBride,Dumbarton,1229
+1130,Ian,Rankin,Cardenden,1230
+1131,Peter,Robinson,Leeds,1231
+1132,Reginald,Hill,Harrowgate,1232
+1133,Colin,Dexter,Stow-on-the-Wold,1233
+1134,P.D.,James,Oxford,1234
+1135,Ruth,Rendell,London,1235
+1136,Ngaio,Marsh,Christchurch,1236
+1137,Margery,Allingham,London,1237
+1138,Dorothy L.,Sayers,Oxford,1238
+1139,Josephine,Tey,Inverness,1239
+1140,Ellis,Peters,Shrewsbury,1240
+1141,Lindsey,Davis,Birmingham,1241
+1142,Steven,Saylor,Texas,1242
+1143,Iain,Pears,Coventry,1243
+1144,Donna,Leon,New Jersey,1244
+1145,Andrea,Camilleri,Porto Empedocle,1245
+1146,Fred,Vargas,Paris,1246
+1147,Georges,Simenon,Liège,1247
+1148,Maj,Sjöwall,Stockholm,1248
+1149,Per,Wahlöö,Gothenburg,1249
+1150,Henning,Mankell,Stockholm,1250
+1151,Stieg,Larsson,Skelleftehamn,1251
+1152,Jo,Nesbø,Oslo,1252
+1153,Camilla,Läckberg,Fjällbacka,1253
+1154,Jussi,Adler-Olsen,Copenhagen,1254
+1155,Arnaldur,Indriðason,Reykjavík,1255
+1156,Torkil,Damhaug,Oslo,1256
+1157,Søren,Sveistrup,Copenhagen,1257
+1158,Ake,Edwardson,Gothenburg,1258
+1159,Kjell,Ola Dahl,Gjøvik,1259
+1160,Håkan,Nesser,Kumla,1260
+1161,Karin,Fossum,Sandefjord,1261
+1162,Leif GW,Persson,Stockholm,1262
+1163,Lars,Kepler,Stockholm,1263
+1164,M. C.,Beaton,Glasgow,1264
+1165,Alexander,McCall Smith,Bulawayo,1265
+1166,Peter,James,Brighton,1266
+1167,Mark,Billingham,Birmingham,1267
+1168,Chris,Ryan,Rowlands Gill,1268
+1169,Andy,McNab,London,1269
+1170,Brad,Thor,Chicago,1270
+1171,Vince,Flynn,St. Paul,1271
+1172,Brad,Taylor,New York,1272
+1173,Jack,Carr,California,1273
+1174,Ben,Cozzi,New York,1274
+1175,Gregg,Hurwitz,San Francisco,1275
+1176,Barry,Eisler,New Jersey,1276
+1177,Lee,Child,Coventry,1277
+1178,Michael,Connelly,Philadelphia,1278
+1179,Dennis,Lehane,Boston,1279
+1180,Robert,Galbraith,Bristol,1280
+1181,Gillian,Flynn,Kansas City,1281
+1182,Paula,Hawkins,Salisbury,1282
+1183,Liane,Moriarty,Sydney,1283
+1184,Jodi,Picoult,New York,1284
+1185,Kristin,Hannah,California,1285
+1186,Elin,Hilderbrand,New York,1286
+1187,Danielle,Steel,New York,1287
+1188,Nora,Roberts,Silver Spring,1288
+1189,Debbie,Macomber,Yakima,1289
+1190,Rosamund,Pilkcher,Lelant,1290
+1191,Maeve,Binchy,Dalkey,1291
+1192,Marian,Keyes,Cork,1292
+1193,Cecelia,Ahern,Dublin,1293
+1194,Jojo,Moyes,London,1294
+1195,Nicholas,Sparks,Omaha,1295
+1196,Alice,Hoffman,New York,1296
+1197,Sarah,Addison Allen,Asheville,1297
+1198,Barbara,Kingsolver,Annapolis,1298
+1199,Ann,Patchett,Los Angeles,1299
+1200,Elizabeth,Strout,Portland,1300
+1201,Marilynne,Robinson,Sandpoint,1301
+1202,Colm,Tóibín,Enniscorthy,1302
+1203,Roddy,Doyle,Dublin,1303
+1204,Sebastian,Faulks,Donnington,1304
+1205,Louis de,Bernières,London,1305
+1206,Ian,McEwan,Aldershot,1306
+1207,Julian,Barnes,Leicester,1307
+1208,Martin,Amis,Oxford,1308
+1209,Zadie,Smith,London,1309
+1210,David,Mitchell,Southport,1310
+1211,Hari,Kunzru,London,1311
+1212,Monica,Ali,Dhaka,1312
+1213,Andrea,Levy,London,1313
+1214,Naomi,Alderman,London,1314
+1215,Esi,Edugyan,Calgary,1315
+1216,Lisa,Taddeo,New Jersey,1316
+1217,Sally,Rooney,Castlebar,1317
+1218,Naoise,Dolan,Dublin,1318
+1219,Douglas,Stuart,Glasgow,1319
+1220,Bernardine,Evaristo,London,1320
+1221,Yaa,Gyasi,Mampong,1321
+1222,Brit,Bennett,Long Beach,1322
+1223,Raven,Leilani,New York,1323
+1224,Roxane,Gay,Omaha,1324
+1225,Ta-Nehisi,Coates,Baltimore,1325
+1226,Jesmyn,Ward,Delisle,1326
+1227,Colson,Whitehead,New York,1327
+1228,Ocean,Vuong,Ho Chi Minh City,1328
+1229,Tommy,Orange,Oakland,1329
+1230,Rebecca,Makkai,Chicago,1330
+1231,Madeline,Miller,Boston,1331
+1232,Téa,Obreht,Belgrade,1332
+1233,Karen,Russell,Miami,1333
+1234,Lauren,Groff,Cooperstown,1334
+1235,Ottessa,Moshfegh,Boston,1335
+1236,Anthony,Doerr,Cleveland,1336
+1237,Richard,Powers,Evanston,1337
+1238,Jennifer,Egan,Chicago,1338
+1239,George,Saunders,Amarillo,1339
+1240,Elizabeth,Gilbert,Waterbury,1340
+1241,Cheryl,Strayed,Spokane,1341
+1242,Jon,Krakauer,Corvallis,1342
+1243,Bill,Bryson,Des Moines,1343
+1244,Michael,Pollan,Long Island,1344
+1245,Malcolm,Gladwell,Fareham,1345
+1246,Yuval Noah,Harari,Kiryat Ata,1346
+1247,Siddhartha,Mukherjee,New Delhi,1347
+1248,Atul,Gawande,Brooklyn,1348
+1249,Paul,Kalanithi,New York,1349
+1250,Oliver,Sacks,London,1350
+1251,Abraham,Verghese,Addis Ababa,1351
+1252,Gabor,Maté,Budapest,1352
+1253,Deepak,Chopra,New Delhi,1353
+1254,Andrew,Weil,Philadelphia,1354
+1255,Eckhart,Tolle,Lünen,1355
+1256,Pema,Chödrön,New York,1356
+1257,Thích Nhất,Hạnh,Huế,1357
+1258,Dalai,Lama,Taktser,1358
+1259,Alan,Watts,Chislehurst,1359
+1260,Ram,Dass,Boston,1360
+1261,Krishnamurti,Madanapalle,Madanapalle,1361
+1262,Jiddu,Krishnamurti,Madanapalle,1362
+1263,Joseph,Campbell,New York,1363
+1264,Mircea,Eliade,Bucharest,1364
+1265,Carl,Jung,Kesswil,1365
+1266,Sigmund,Freud,Freiberg,1366
+1267,Alfred,Adler,Vienna,1367
+1268,Viktor,Frankl,Vienna,1368
+1269,Erich,Fromm,Frankfurt,1369
+1270,Karen,Horney,Hamburg,1370
+1271,Erik,Erikson,Frankfurt,1371
+1272,B.F.,Skinner,Susquehanna,1372
+1273,Carl,Rogers,Oak Park,1373
+1274,Abraham,Maslow,Brooklyn,1374
+1275,Jean,Piaget,Neuchâtel,1375
+1276,Lev,Vygotsky,Orsha,1376
+1277,Noam,Chomsky,Philadelphia,1377
+1278,Steven,Pinker,Montreal,1378
+1279,Daniel,Kahneman,Tel Aviv,1379
+1280,Amos,Tversky,Haifa,1380
+1281,Dan,Ariely,New York,1381
+1282,Richard H.,Thaler,East Orange,1382
+1283,Daniel,Gilbert,Missoula,1383
+1284,Malcolm,Gladwell,Fareham,1384
+1285,Charles,Duhigg,New Haven,1385
+1286,Cal,Newport,Richmond,1386
+1287,Ryan,Holiday,Sacramento,1387
+1288,James,Clear,Hamilton,1388
+1289,Seth,Godin,Mount Vernon,1389
+1290,Simon,Sinek,Wimbledon,1390
+1291,Tony,Robbins,North Hollywood,1391
+1292,Stephen,Covey,Salt Lake City,1392
+1293,Dale,Carnegie,Maryville,1393
+1294,Napoleon,Hill,Pound,1394
+1295,Jim,Rohn,Yakima,1395
+1296,Zig,Ziglar,Coffee County,1396
+1297,Earl,Nightingale,Los Angeles,1397
+1298,Wayne,Dyer,Detroit,1398
+1299,Louise,Hay,Los Angeles,1399
+1300,Byron,Katie,Los Angeles,1400
+1301,Neale Donald,Walsch,New York,1401
+1302,Rhonda,Byrne,Melbourne,1402
+1303,Elizabeth,Gilbert,Waterbury,1403
+1304,Cheryl,Strayed,Spokane,1404
+1305,Brene,Brown,San Antonio,1405
+1306,Glennon,Doyle,Fairfax,1406
+1307,Pema,Chödrön,New York,1407
+1308,Deepak,Chopra,New Delhi,1408
+1309,Eckhart,Tolle,Lünen,1409
+1310,Ram,Dass,Boston,1410
+1311,Alan,Watts,Chislehurst,1411
+1312,Jon,Kabat-Zinn,New York,1412
+1313,Tara,Brach,Atlanta,1413
+1314,Jack,Kornfield,Baltimore,1414
+1315,Sharon,Salzberg,New York,1415
+1316,Joseph,Goldstein,New York,1416
+1317,Matthieu,Ricard,Créteil,1417
+1318,Dalai,Lama,Taktser,1418
+1319,Thích Nhất,Hạnh,Huế,1419
+1320,Paulo,Coelho,Rio de Janeiro,1420
+1321,Khalil,Gibran,Bsharri,1421
+1322,Hermann,Hesse,Calw,1422
+1323,Antoine de,Saint-Exupéry,Lyon,1423
+1324,Richard,Bach,Oak Park,1424
+1325,Mitch,Albom,Trenton,1425
+1326,Garth,Stein,Los Angeles,1426
+1327,Kristin,Hannah,California,1427
+1328,Jodi,Picoult,New York,1428
+1329,Liane,Moriarty,Sydney,1429
+1330,Paula,Hawkins,Salisbury,1430
+1331,Gillian,Flynn,Kansas City,1431
+1332,Tana,French,Vermont,1432
+1333,Lisa,Jewell,London,1433
+1334,B.A.,Paris,Paris,1434
+1335,Shari,Lapena,Toronto,1435
+1336,Mary,Kubica,Chicago,1436
+1337,JP,Delaney,New York,1437
+1338,Riley,Sager,Pennsylvania,1438
+1339,Ruth,Ware,Lewes,1439
+1340,Alex,Michaelides,Cyprus,1440
+1341,A.J.,Finn,New York,1441
+1342,Louise,Penny,Toronto,1442
+1343,Ann,Cleves,Hereford,1443
+1344,Peter,May,Glasgow,1444
+1345,Tess,Gerritsen,San Diego,1445
+1346,Karin,Slaughter,Covington,1446
+1347,Mo,Hayder,Essex,1447
+1348,Stuart,MacBride,Dumbarton,1448
+1349,Ian,Rankin,Cardenden,1449
+1350,Peter,Robinson,Leeds,1450
+1351,Reginald,Hill,Harrowgate,1451
+1352,Colin,Dexter,Stow-on-the-Wold,1452
+1353,P.D.,James,Oxford,1453
+1354,Ruth,Rendell,London,1454
+1355,Ngaio,Marsh,Christchurch,1455
+1356,Margery,Allingham,London,1456
+1357,Dorothy L.,Sayers,Oxford,1457
+1358,Josephine,Tey,Inverness,1458
+1359,Ellis,Peters,Shrewsbury,1459
+1360,Lindsey,Davis,Birmingham,1460
+1361,Steven,Saylor,Texas,1461
+1362,Iain,Pears,Coventry,1462
+1363,Donna,Leon,New Jersey,1463
+1364,Andrea,Camilleri,Porto Empedocle,1464
+1365,Fred,Vargas,Paris,1465
+1366,Georges,Simenon,Liège,1466
+1367,Maj,Sjöwall,Stockholm,1467
+1368,Per,Wahlöö,Gothenburg,1468
+1369,Henning,Mankell,Stockholm,1469
+1370,Stieg,Larsson,Skelleftehamn,1470
+1371,Jo,Nesbø,Oslo,1471
+1372,Camilla,Läckberg,Fjällbacka,1472
+1373,Jussi,Adler-Olsen,Copenhagen,1473
+1374,Arnaldur,Indriðason,Reykjavík,1474
+1375,Torkil,Damhaug,Oslo,1475
+1376,Søren,Sveistrup,Copenhagen,1476
+1377,Ake,Edwardson,Gothenburg,1477
+1378,Kjell,Ola Dahl,Gjøvik,1478
+1379,Håkan,Nesser,Kumla,1479
+1380,Karin,Fossum,Sandefjord,1480
+1381,Leif GW,Persson,Stockholm,1481
+1382,Lars,Kepler,Stockholm,1482
+1383,M. C.,Beaton,Glasgow,1483
+1384,Alexander,McCall Smith,Bulawayo,1484
+1385,Peter,James,Brighton,1485
+1386,Mark,Billingham,Birmingham,1486
+1387,Chris,Ryan,Rowlands Gill,1487
+1388,Andy,McNab,London,1488
+1389,Brad,Thor,Chicago,1489
+1390,Vince,Flynn,St. Paul,1490
+1391,Brad,Taylor,New York,1491
+1392,Jack,Carr,California,1492
+1393,Ben,Cozzi,New York,1493
+1394,Gregg,Hurwitz,San Francisco,1494
+1395,Barry,Eisler,New Jersey,1495
+1396,Lee,Child,Coventry,1496
+1397,Michael,Connelly,Philadelphia,1497
+1398,Dennis,Lehane,Boston,1498
+1399,Robert,Galbraith,Bristol,1499
+1400,Gillian,Flynn,Kansas City,1500
+1401,Paula,Hawkins,Salisbury,1501
+1402,Liane,Moriarty,Sydney,1502
+1403,Jodi,Picoult,New York,1503
+1404,Kristin,Hannah,California,1504
+1405,Elin,Hilderbrand,New York,1505
+1406,Danielle,Steel,New York,1506
+1407,Nora,Roberts,Silver Spring,1507
+1408,Debbie,Macomber,Yakima,1508
+1409,Rosamund,Pilkcher,Lelant,1509
+1410,Maeve,Binchy,Dalkey,1510
+1411,Marian,Keyes,Cork,1511
+1412,Cecelia,Ahern,Dublin,1512
+1413,Jojo,Moyes,London,1513
+1414,Nicholas,Sparks,Omaha,1514
+1415,Alice,Hoffman,New York,1515
+1416,Sarah,Addison Allen,Asheville,1516
+1417,Barbara,Kingsolver,Annapolis,1517
+1418,Ann,Patchett,Los Angeles,1518
+1419,Elizabeth,Strout,Portland,1519
+1420,Marilynne,Robinson,Sandpoint,1520
+1421,Colm,Tóibín,Enniscorthy,1521
+1422,Roddy,Doyle,Dublin,1522
+1423,Sebastian,Faulks,Donnington,1523
+1424,Louis de,Bernières,London,1524
+1425,Ian,McEwan,Aldershot,1525
+1426,Julian,Barnes,Leicester,1526
+1427,Martin,Amis,Oxford,1527
+1428,Zadie,Smith,London,1528
+1429,David,Mitchell,Southport,1529
+1430,Hari,Kunzru,London,1530
+1431,Monica,Ali,Dhaka,1531
+1432,Andrea,Levy,London,1532
+1433,Naomi,Alderman,London,1533
+1434,Esi,Edugyan,Calgary,1534
+1435,Lisa,Taddeo,New Jersey,1535
+1436,Sally,Rooney,Castlebar,1536
+1437,Naoise,Dolan,Dublin,1537
+1438,Douglas,Stuart,Glasgow,1538
+1439,Bernardine,Evaristo,London,1539
+1440,Yaa,Gyasi,Mampong,1540
+1441,Brit,Bennett,Long Beach,1541
+1442,Raven,Leilani,New York,1542
+1443,Roxane,Gay,Omaha,1543
+1444,Ta-Nehisi,Coates,Baltimore,1544
+1445,Jesmyn,Ward,Delisle,1545
+1446,Colson,Whitehead,New York,1546
+1447,Ocean,Vuong,Ho Chi Minh City,1547
+1448,Tommy,Orange,Oakland,1548
+1449,Rebecca,Makkai,Chicago,1549
+1450,Madeline,Miller,Boston,1550
+1451,Téa,Obreht,Belgrade,1551
+1452,Karen,Russell,Miami,1552
+1453,Lauren,Groff,Cooperstown,1553
+1454,Ottessa,Moshfegh,Boston,1554
+1455,Anthony,Doerr,Cleveland,1555
+1456,Richard,Powers,Evanston,1556
+1457,Jennifer,Egan,Chicago,1557
+1458,George,Saunders,Amarillo,1558
+1459,Elizabeth,Gilbert,Waterbury,1559
+1460,Cheryl,Strayed,Spokane,1560
+1461,Jon,Krakauer,Corvallis,1561
+1462,Bill,Bryson,Des Moines,1562
+1463,Michael,Pollan,Long Island,1563
+1464,Malcolm,Gladwell,Fareham,1564
+1465,Yuval Noah,Harari,Kiryat Ata,1565
+1466,Siddhartha,Mukherjee,New Delhi,1566
+1467,Atul,Gawande,Brooklyn,1567
+1468,Paul,Kalanithi,New York,1568
+1469,Oliver,Sacks,London,1569
+1470,Abraham,Verghese,Addis Ababa,1570
+1471,Gabor,Maté,Budapest,1571
+1472,Deepak,Chopra,New Delhi,1572
+1473,Andrew,Weil,Philadelphia,1573
+1474,Eckhart,Tolle,Lünen,1574
+1475,Pema,Chödrön,New York,1575
+1476,Thích Nhất,Hạnh,Huế,1576
+1477,Dalai,Lama,Taktser,1577
+1478,Alan,Watts,Chislehurst,1578
+1479,Ram,Dass,Boston,1579
+1480,Krishnamurti,Madanapalle,Madanapalle,1580
+1481,Jiddu,Krishnamurti,Madanapalle,1581
+1482,Joseph,Campbell,New York,1582
+1483,Mircea,Eliade,Bucharest,1583
+1484,Carl,Jung,Kesswil,1584
+1485,Sigmund,Freud,Freiberg,1585
+1486,Alfred,Adler,Vienna,1586
+1487,Viktor,Frankl,Vienna,1587
+1488,Erich,Fromm,Frankfurt,1588
+1489,Karen,Horney,Hamburg,1589
+1490,Erik,Erikson,Frankfurt,1590
+1491,B.F.,Skinner,Susquehanna,1591
+1492,Carl,Rogers,Oak Park,1592
+1493,Abraham,Maslow,Brooklyn,1593
+1494,Jean,Piaget,Neuchâtel,1594
+1495,Lev,Vygotsky,Orsha,1595
+1496,Noam,Chomsky,Philadelphia,1596
+1497,Steven,Pinker,Montreal,1597
+1498,Daniel,Kahneman,Tel Aviv,1598
+1499,Amos,Tversky,Haifa,1599
+1500,Dan,Ariely,New York,1600
+1501,Richard H.,Thaler,East Orange,1601
+1502,Daniel,Gilbert,Missoula,1602
+1503,Malcolm,Gladwell,Fareham,1603
+1504,Charles,Duhigg,New Haven,1604
+1505,Cal,Newport,Richmond,1605
+1506,Ryan,Holiday,Sacramento,1606

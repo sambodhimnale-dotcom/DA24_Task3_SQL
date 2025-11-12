@@ -1,0 +1,1001 @@
+product_id,fruit_name,category,price,storage_product
+2,Orange,Citrus,2.15,4
+3,Peach,Stone Fruit,4.99,0
+4,Banana,Tropical,1.8,13
+5,Watermelon,Melon,0.75,15
+6,Apple,Pome,3.4,0
+7,Blueberry,Berry,12.99,2
+8,Lemon,Citrus,3.1,4
+9,Mango,Tropical,5.5,13
+10,Cherry,Stone Fruit,15,0
+11,Raspberry,Berry,13.5,2
+12,Grapefruit,Citrus,2.35,4
+13,Plum,Stone Fruit,5.19,0
+14,Pineapple,Tropical,2,13
+15,Cantaloupe,Melon,0.95,15
+16,Pear,Pome,3.6,0
+17,Blackberry,Berry,13.99,2
+18,Lime,Citrus,3.3,4
+19,Papaya,Tropical,5.7,13
+20,Apricot,Stone Fruit,15.2,0
+21,Goji Berry,Berry,14.1,2
+22,Tangerine,Citrus,2.55,4
+23,Nectarine,Stone Fruit,5.39,0
+24,Kiwi,Tropical,2.2,13
+25,Honeydew,Melon,1.15,15
+26,Quince,Pome,3.8,0
+27,Cranberry,Berry,14.3,2
+28,Mandarin,Citrus,3.5,4
+29,Avocado,Tropical,5.9,13
+30,Sloe,Stone Fruit,15.4,0
+31,Currant,Berry,14.5,2
+32,Pomelo,Citrus,2.75,4
+33,Cherry Plum,Stone Fruit,5.59,0
+34,Dragon Fruit,Tropical,2.4,13
+35,Casaba Melon,Melon,1.35,15
+36,Loquat,Pome,4,0
+37,Gooseberry,Berry,14.7,2
+38,Blood Orange,Citrus,3.7,4
+39,Litchi,Tropical,6.1,13
+40,Damson,Stone Fruit,15.6,0
+41,Elderberry,Berry,14.9,2
+42,Kumquat,Citrus,2.95,4
+43,Mirabelle,Stone Fruit,5.79,0
+44,Coconut,Tropical,2.6,13
+45,Sharlyn Melon,Melon,1.55,15
+46,Medlar,Pome,4.2,0
+47,Bilberry,Berry,15.1,2
+48,Clementine,Citrus,3.9,4
+49,Durian,Tropical,6.3,13
+50,Greengage,Stone Fruit,15.8,0
+51,Boysenberry,Berry,15.3,2
+52,Bergamot,Citrus,3.15,4
+53,Amla,Stone Fruit,5.99,0
+54,Guava,Tropical,2.8,13
+55,Piel de Sapo,Melon,1.75,15
+56,Nashi Pear,Pome,4.4,0
+57,Huckleberry,Berry,15.5,2
+58,Yuzu,Citrus,4.1,4
+59,Passion Fruit,Tropical,6.5,13
+60,Hog Plum,Stone Fruit,16,0
+61,Lingonberry,Berry,15.7,2
+62,Sweet Lime,Citrus,3.35,4
+63,Jujube,Stone Fruit,6.19,0
+64,Rambutan,Tropical,3,13
+65,Horned Melon,Melon,1.95,15
+66,Crabapple,Pome,4.6,0
+67,Mulberry,Berry,15.9,2
+68,Ugli Fruit,Citrus,4.3,4
+69,Pomegranate,Tropical,6.7,13
+70,Blackthorn,Stone Fruit,16.2,0
+71,Salmonberry,Berry,16.1,2
+72,Meyer Lemon,Citrus,3.55,4
+73,Lychee,Tropical,6.9,13
+74,Plantain,Tropical,3.2,13
+75,Persimmon,Pome,4.8,0
+76,Star Fruit,Tropical,7.1,13
+77,Carambola,Tropical,3.4,13
+78,Pummelo,Citrus,4.5,4
+79,Kiwifruit,Tropical,7.3,13
+80,Longan,Tropical,3.6,13
+81,Ackee,Tropical,7.5,13
+82,Feijoa,Tropical,3.8,13
+83,Jabuticaba,Tropical,7.7,13
+84,Jackfruit,Tropical,4,13
+85,Breadfruit,Tropical,7.9,13
+86,Marula,Tropical,4.2,13
+87,Cherimoya,Tropical,8.1,13
+88,Sapodilla,Tropical,4.4,13
+89,Mangosteen,Tropical,8.3,13
+90,Fig,Tropical,4.6,13
+91,Tamarind,Tropical,8.5,13
+92,Guinep,Tropical,4.8,13
+93,Kaffir Lime,Citrus,5,4
+94,Custard Apple,Tropical,8.7,13
+95,Date,Tropical,5.2,13
+96,Star Apple,Tropical,8.9,13
+97,Wood Apple,Tropical,5.4,13
+98,Bayberry,Berry,16.3,2
+99,Navel Orange,Citrus,3.75,4
+100,Black Cherry,Stone Fruit,16.4,0
+101,Tayberry,Berry,16.5,2
+102,Seville Orange,Citrus,3.95,4
+103,White Currant,Berry,16.7,2
+104,Tangelo,Citrus,4.15,4
+105,Redcurrant,Berry,16.9,2
+106,Key Lime,Citrus,4.35,4
+107,Loganberry,Berry,17.1,2
+108,Blood Lime,Citrus,4.55,4
+109,Jostaberry,Berry,17.3,2
+110,Finger Lime,Citrus,4.75,4
+111,Salak Palm Fruit,Tropical,9.1,13
+112,Guava Berry,Berry,17.5,2
+113,Tangor Fruit,Citrus,4.95,4
+114,Ambarella Plum,Stone Fruit,6.39,0
+115,Hala Fruit,Tropical,5,13
+116,Asian Pear,Pome,5,0
+117,Juneberry,Berry,17.7,2
+118,Calamansi Lime,Citrus,5.15,4
+119,Canistel Fruit,Tropical,9.5,13
+120,Prune Plum,Stone Fruit,16.6,0
+121,Bayberry Wax,Berry,17.9,2
+122,Chinotto Orange,Citrus,5.35,4
+123,Black Apricot,Stone Fruit,6.59,0
+124,Mamey Sapote,Tropical,5.2,13
+125,Pepino Melon,Melon,2.15,15
+126,Serviceberry Pome,Pome,5.2,0
+127,Açai Berry,Berry,18.1,2
+128,Etrog Citron,Citrus,5.55,4
+129,Rambutan Fruit,Tropical,9.7,13
+130,Nance Fruit,Tropical,5.4,13
+131,Blackcurrant,Berry,18.3,2
+132,Buddha's Hand,Citrus,5.75,4
+133,Yellow Plum,Stone Fruit,6.79,0
+134,Bignay Berry,Berry,18.5,2
+135,Melon Pear,Melon,2.35,15
+136,Hawthorn Fruit,Pome,5.4,0
+137,Chokeberry,Berry,18.7,2
+138,Citron Fruit,Citrus,5.95,4
+139,Tiete Plum,Stone Fruit,6.99,0
+140,Jujube Fruit,Tropical,5.6,13
+141,Cloudberry,Berry,18.9,2
+142,Desert Lime,Citrus,6.15,4
+143,Black Sapote,Tropical,9.9,13
+144,Red Pomelo,Citrus,6.35,4
+145,Korean Melon,Melon,2.55,15
+146,Medlar Pome,Pome,5.6,0
+147,Gooseberry Green,Berry,19.1,2
+148,Australian Lime,Citrus,6.55,4
+149,Snake Fruit,Tropical,10.1,13
+150,Canistel Peach,Tropical,5.8,13
+151,Akebi Berry,Berry,19.3,2
+152,Kishu Mandarin,Citrus,6.75,4
+153,Star Plum,Stone Fruit,7.19,0
+154,Velvet Tamarind,Tropical,10.3,13
+155,Honeydew Green,Melon,2.75,15
+156,Sugar Apple,Tropical,10.5,13
+157,Miracle Berry,Berry,19.5,2
+158,Oroblanco Grapefruit,Citrus,6.95,4
+159,Wampee Fruit,Tropical,10.7,13
+160,Feijoa Fruit,Pome,5.8,0
+161,Jaboticaba,Tropical,6,13
+162,Sudachi Citrus,Citrus,7.15,4
+163,Kaki Persimmon,Pome,6,0
+164,Monster Fruit,Tropical,10.9,13
+165,Mouse Melon,Melon,2.95,15
+166,Mountain Apple,Tropical,11.1,13
+167,Cocona Fruit,Tropical,6.2,13
+168,Red Huckleberry,Berry,19.7,2
+169,Cedrat Citrus,Citrus,7.35,4
+170,Hachiya Pome,Pome,6.2,0
+171,Tamarillo,Tropical,11.3,13
+172,Casaba White,Melon,3.15,15
+173,Soursop,Tropical,11.5,13
+174,Ugni Berry,Berry,19.9,2
+175,Finger Lime,Citrus,7.55,4
+176,Fuyu Pome,Pome,6.4,0
+177,White Sapote,Tropical,11.7,13
+178,Snake Melon,Melon,3.35,15
+179,Chempedak,Tropical,11.9,13
+180,Illawarra Plum,Stone Fruit,7.39,0
+181,Thimbleberry,Berry,20.1,2
+182,Valencia Orange,Citrus,7.75,4
+183,Cacao Pod,Tropical,12.1,13
+184,Kiwanos Melon,Melon,3.55,15
+185,Naranjilla,Tropical,12.3,13
+186,Quince Pome,Pome,6.6,0
+187,Salmonberry,Berry,20.3,2
+188,Limequat,Citrus,7.95,4
+189,Pepino Dulce,Tropical,12.5,13
+190,Marang Fruit,Tropical,12.7,13
+191,White Strawberry,Berry,20.5,2
+192,Tangelo Minneola,Citrus,8.15,4
+193,Black Mulberry,Berry,20.7,2
+194,Sweet Orange,Citrus,8.35,4
+195,Satsuma Mandarin,Citrus,8.55,4
+196,Red Navel Orange,Citrus,8.75,4
+197,Shaddock Pomelo,Citrus,8.95,4
+198,Pink Lemonade Berry,Berry,20.9,2
+199,Ponderosa Lemon,Citrus,9.15,4
+200,Brazos Blackberry,Berry,21.1,2
+201,Lisbon Lemon,Citrus,9.35,4
+202,Tangelolo,Citrus,9.55,4
+203,Murcott Mandarin,Citrus,9.75,4
+204,Sunkist Orange,Citrus,9.95,4
+205,Ugni Myrtus,Berry,21.3,2
+206,Bush Lemon,Citrus,10.15,4
+207,Eureka Lemon,Citrus,10.35,4
+208,Carrizo Orange,Citrus,10.55,4
+209,Eustis Limequat,Citrus,10.75,4
+210,Meiwa Kumquat,Citrus,10.95,4
+211,Calamondin Orange,Citrus,11.15,4
+212,Australian Round Lime,Citrus,11.35,4
+213,Ponkan Mandarin,Citrus,11.55,4
+214,Sweetie Grapefruit,Citrus,11.75,4
+215,Rangpur Lime,Citrus,11.95,4
+216,Washington Navel,Citrus,12.15,4
+217,Karna Orange,Citrus,12.35,4
+218,Rough Lemon,Citrus,12.55,4
+219,Sudachi Lime,Citrus,12.75,4
+220,Jaffa Orange,Citrus,12.95,4
+221,Indio Mandarin,Citrus,13.15,4
+222,Eustis Orange,Citrus,13.35,4
+223,Australian Finger Lime,Citrus,13.55,4
+224,Sunburst Mandarin,Citrus,13.75,4
+225,Red Seville Orange,Citrus,13.95,4
+226,Sanbokan Citrus,Citrus,14.15,4
+227,Owari Satsuma,Citrus,14.35,4
+228,Nules Clementine,Citrus,14.55,4
+229,Fukushu Kumquat,Citrus,14.75,4
+230,Keraji Mandarin,Citrus,14.95,4
+231,Ichang Lemon,Citrus,15.15,4
+232,Australian Red Lime,Citrus,15.35,4
+233,Willowleaf Mandarin,Citrus,15.55,4
+234,Orangelo Citrus,Citrus,15.75,4
+235,Shekwasha Citrus,Citrus,15.95,4
+236,Ujukitsu Citrus,Citrus,16.15,4
+237,Chinook Mandarin,Citrus,16.35,4
+238,Ambersweet Orange,Citrus,16.55,4
+239,Eremocitrus Lime,Citrus,16.75,4
+240,Kaffir Lime,Citrus,16.95,4
+241,Moro Orange,Citrus,17.15,4
+242,Seedless Satsuma,Citrus,17.35,4
+243,Caffin Lime,Citrus,17.55,4
+244,Cocktail Orange,Citrus,17.75,4
+245,Sampson Tangelo,Citrus,17.95,4
+246,Fairchild Mandarin,Citrus,18.15,4
+247,Troyer Orange,Citrus,18.35,4
+248,Variegated Lemon,Citrus,18.55,4
+249,Cleopatra Mandarin,Citrus,18.75,4
+250,Kalamata Orange,Citrus,18.95,4
+251,Sour Orange,Citrus,19.15,4
+252,Annona Squamosa,Tropical,12.9,13
+253,Green Kaka Plum,Stone Fruit,7.59,0
+254,Jaboticaba Paulista,Tropical,13.1,13
+255,Pepino Gold Melon,Melon,3.75,15
+256,Rowanberry,Berry,21.5,2
+257,Ugni Feijoa Hybrid,Tropical,13.3,13
+258,Sea Grape,Tropical,13.5,13
+259,White Guava,Tropical,13.7,13
+260,Purple Passion,Tropical,13.9,13
+261,Black Cherry Plum,Stone Fruit,7.79,0
+262,Ice Cream Bean,Tropical,14.1,13
+263,Mangaba Fruit,Tropical,14.3,13
+264,Pigeon Plum,Stone Fruit,7.99,0
+265,Genip Fruit,Tropical,14.5,13
+266,Riberry Fruit,Berry,21.7,2
+267,Sugar Plum,Stone Fruit,8.19,0
+268,Salal Berry,Berry,21.9,2
+269,Canarium Nut,Tropical,14.7,13
+270,Canistel Hybrid,Tropical,14.9,13
+271,Cranberry Highbush,Berry,22.1,2
+272,Bignay Tree Fruit,Berry,22.3,2
+273,Natal Plum,Berry,22.5,2
+274,Pink Currant,Berry,22.7,2
+275,Red Blackcurrant,Berry,22.9,2
+276,White Redcurrant,Berry,23.1,2
+277,Jostaberry Black,Berry,23.3,2
+278,Red Loganberry,Berry,23.5,2
+279,Black Tayberry,Berry,23.7,2
+280,Black Goji Berry,Berry,23.9,2
+281,Red Elderberry,Berry,24.1,2
+282,White Mulberry,Berry,24.3,2
+283,Red Huckleberry,Berry,24.5,2
+284,Red Bilberry,Berry,24.7,2
+285,Saskatoon Berry,Berry,24.9,2
+286,Aronia Berry,Berry,25.1,2
+287,Cornelian Cherry,Berry,25.3,2
+288,Highbush Cranberry,Berry,25.5,2
+289,Buffaloberry,Berry,25.7,2
+290,Crowberry,Berry,25.9,2
+291,Sea Buckthorn,Berry,26.1,2
+292,Wineberry,Berry,26.3,2
+293,Chokecherry,Berry,26.5,2
+294,Partridgeberry,Berry,26.7,2
+295,Squawberry,Berry,26.9,2
+296,Bearberry,Berry,27.1,2
+297,Pink Currant Fruit,Berry,27.3,2
+298,Champagne Currant,Berry,27.5,2
+299,Clove Currant,Berry,27.7,2
+300,Golden Currant,Berry,27.9,2
+301,Wax Currant,Berry,28.1,2
+302,Alpine Currant,Berry,28.3,2
+303,Swamp Currant,Berry,28.5,2
+304,Red Gooseberry,Berry,28.7,2
+305,Green Gooseberry,Berry,28.9,2
+306,Yellow Gooseberry,Berry,29.1,2
+307,Pixwell Gooseberry,Berry,29.3,2
+308,Hinnomaki Gooseberry,Berry,29.5,2
+309,Spinefree Gooseberry,Berry,29.7,2
+310,Leveller Gooseberry,Berry,29.9,2
+311,Haskap Berry,Berry,30.1,2
+312,Nanking Cherry,Stone Fruit,8.39,0
+313,Schisandra Berry,Berry,30.5,2
+314,Buffalo Currant,Berry,30.7,2
+315,Black Tayberry Fruit,Berry,30.9,2
+316,Purple Loganberry,Berry,31.1,2
+317,Green Jostaberry,Berry,31.3,2
+318,Arctic Raspberry,Berry,31.5,2
+319,Beach Plum,Stone Fruit,8.59,0
+320,Ambarella Red Plum,Stone Fruit,8.79,0
+321,Green Nance,Tropical,15.1,13
+322,Acerola Cherry,Berry,31.7,2
+323,Camu Camu,Berry,31.9,2
+324,Pequi Fruit,Tropical,15.3,13
+325,Cupuacu Fruit,Tropical,15.5,13
+326,Tucuma Fruit,Tropical,15.7,13
+327,Bacaba Fruit,Tropical,15.9,13
+328,Sapucaia Nut Fruit,Tropical,16.1,13
+329,Genipa Black,Tropical,16.3,13
+330,Calamondin Hybrid,Citrus,19.35,4
+331,Ugni Cherry,Berry,32.1,2
+332,White Mulberry Fruit,Berry,32.3,2
+333,Black Raspberry,Berry,32.5,2
+334,White Raspberry,Berry,32.7,2
+335,Purple Raspberry,Berry,32.9,2
+336,Golden Raspberry,Berry,33.1,2
+337,Pink Raspberry,Berry,33.3,2
+338,Red Mulberry,Berry,33.5,2
+339,Purple Mulberry,Berry,33.7,2
+340,Pink Currant Pink,Berry,33.9,2
+341,White Currant Pink,Berry,34.1,2
+342,Blackcurrant Red,Berry,34.3,2
+343,Redcurrant White,Berry,34.5,2
+344,Jostaberry Green,Berry,34.7,2
+345,Loganberry Black,Berry,34.9,2
+346,Tayberry Red,Berry,35.1,2
+347,Goji Berry Red,Berry,35.3,2
+348,Elderberry Red,Berry,35.5,2
+349,Mulberry Black,Berry,35.7,2
+350,Huckleberry Black,Berry,35.9,2
+351,Bilberry Black,Berry,36.1,2
+352,Boysenberry Black,Berry,36.3,2
+353,Dewberry Black,Berry,36.5,2
+354,Wineberry Red Fruit,Berry,36.7,2
+355,Cloudberry Orange Fruit,Berry,36.9,2
+356,Salmonberry Red Fruit,Berry,37.1,2
+357,Thimbleberry Red Fruit,Berry,37.3,2
+358,Otaheite Gooseberry,Berry,37.5,2
+359,Ugni Berry Red,Berry,37.7,2
+360,Feijoa Berry,Berry,37.9,2
+361,Miracle Berry Red,Berry,38.1,2
+362,Riberry Red,Berry,38.3,2
+363,Salal Berry Black,Berry,38.5,2
+364,Natal Plum Red,Berry,38.7,2
+365,Cornelian Cherry Red,Berry,38.9,2
+366,Nanking Cherry Red,Stone Fruit,8.99,0
+367,Schisandra Berry Red,Berry,39.3,2
+368,Aronia Berry Black,Berry,39.5,2
+369,Sea Buckthorn Orange,Berry,39.7,2
+370,Chokecherry Black,Berry,39.9,2
+371,Partridgeberry Red,Berry,40.1,2
+372,Squawberry Red,Berry,40.3,2
+373,Bearberry Red,Berry,40.5,2
+374,Currant Red Fruit,Berry,40.7,2
+375,Currant White Fruit,Berry,40.9,2
+376,Currant Black Fruit,Berry,41.1,2
+377,Gooseberry Hinnomaki Red,Berry,41.3,2
+378,Gooseberry Pixwell Green,Berry,41.5,2
+379,Haskap Blue,Berry,41.7,2
+380,Buffalo Currant Red,Berry,41.9,2
+381,Acerola Cherry Red,Berry,42.1,2
+382,Camu Camu Red,Berry,42.3,2
+383,Saskatoon Berry Blue,Berry,42.5,2
+384,Highbush Cranberry Red,Berry,42.7,2
+385,Buffaloberry Red,Berry,42.9,2
+386,Crowberry Black Fruit,Berry,43.1,2
+387,Wineberry Black Fruit,Berry,43.3,2
+388,Arctic Raspberry Pink,Berry,43.5,2
+389,Sloe Plum,Stone Fruit,9.19,0
+390,Damson Plum,Stone Fruit,9.39,0
+391,Greengage Plum,Stone Fruit,9.59,0
+392,Mirabelle Plum,Stone Fruit,9.79,0
+393,Blackthorn Plum,Stone Fruit,9.99,0
+394,Amla Plum,Stone Fruit,10.19,0
+395,Red Cherry Plum,Stone Fruit,10.39,0
+396,Green Hog Plum,Stone Fruit,10.59,0
+397,Black Illawarra Plum,Stone Fruit,10.79,0
+398,Green Kaka Plum,Stone Fruit,10.99,0
+399,Red Pigeon Plum,Stone Fruit,11.19,0
+400,Purple Sugar Plum,Stone Fruit,11.39,0
+401,Yellow Ambarella Plum,Stone Fruit,11.59,0
+402,Orange Canistel Plum,Tropical,16.5,13
+403,Red Jujube,Tropical,16.7,13
+404,Yellow Nance,Tropical,16.9,13
+405,Purple Beach Plum,Stone Fruit,11.79,0
+406,White Mulberry Berry,Berry,43.7,2
+407,Black Raspberry Berry,Berry,43.9,2
+408,White Raspberry Berry,Berry,44.1,2
+409,Purple Raspberry Berry,Berry,44.3,2
+410,Golden Raspberry Berry,Berry,44.5,2
+411,Pink Raspberry Berry,Berry,44.7,2
+412,Red Mulberry Berry,Berry,44.9,2
+413,Purple Mulberry Berry,Berry,45.1,2
+414,Pink Currant Berry,Berry,45.3,2
+415,White Currant Pink Berry,Berry,45.5,2
+416,Blackcurrant Red Berry,Berry,45.7,2
+417,Redcurrant White Berry,Berry,45.9,2
+418,Jostaberry Green Berry,Berry,46.1,2
+419,Loganberry Black Berry,Berry,46.3,2
+420,Tayberry Red Berry,Berry,46.5,2
+421,Goji Berry Red Berry,Berry,46.7,2
+422,Elderberry Red Berry,Berry,46.9,2
+423,Mulberry Black Berry,Berry,47.1,2
+424,Huckleberry Black Berry,Berry,47.3,2
+425,Bilberry Black Berry,Berry,47.5,2
+426,Boysenberry Black Berry,Berry,47.7,2
+427,Dewberry Black Berry,Berry,47.9,2
+428,Wineberry Red Berry,Berry,48.1,2
+429,Cloudberry Orange Berry,Berry,48.3,2
+430,Salmonberry Red Berry,Berry,48.5,2
+431,Thimbleberry Red Berry,Berry,48.7,2
+432,Otaheite Gooseberry Berry,Berry,48.9,2
+433,Ugni Berry Red Berry,Berry,49.1,2
+434,Feijoa Berry Green,Berry,49.3,2
+435,Miracle Berry Red Berry,Berry,49.5,2
+436,Riberry Red Berry,Berry,49.7,2
+437,Salal Berry Black Berry,Berry,49.9,2
+438,Natal Plum Red Berry,Berry,50.1,2
+439,Cornelian Cherry Red Berry,Berry,50.3,2
+440,Nanking Cherry Berry,Stone Fruit,11.99,0
+441,Schisandra Berry Red Berry,Berry,50.7,2
+442,Aronia Berry Black Berry,Berry,50.9,2
+443,Sea Buckthorn Orange Berry,Berry,51.1,2
+444,Chokecherry Black Berry,Berry,51.3,2
+445,Partridgeberry Red Berry,Berry,51.5,2
+446,Squawberry Red Berry,Berry,51.7,2
+447,Bearberry Red Berry,Berry,51.9,2
+448,Currant Red Berry,Berry,52.1,2
+449,Currant White Berry,Berry,52.3,2
+450,Currant Black Berry,Berry,52.5,2
+451,Gooseberry Hinnomaki Berry,Berry,52.7,2
+452,Gooseberry Pixwell Berry,Berry,52.9,2
+453,Haskap Blue Berry,Berry,53.1,2
+454,Buffalo Currant Red Berry,Berry,53.3,2
+455,Acerola Cherry Red Berry,Berry,53.5,2
+456,Camu Camu Red Berry,Berry,53.7,2
+457,Saskatoon Berry Blue Berry,Berry,53.9,2
+458,Highbush Cranberry Red Berry,Berry,54.1,2
+459,Buffaloberry Red Berry,Berry,54.3,2
+460,Crowberry Black Berry,Berry,54.5,2
+461,Wineberry Black Berry,Berry,54.7,2
+462,Arctic Raspberry Pink Berry,Berry,54.9,2
+463,Kumquat Orange,Citrus,19.55,4
+464,Limequat Yellow,Citrus,19.75,4
+465,Calamondin Orange Red,Citrus,19.95,4
+466,Meyer Lemon Yellow,Citrus,20.15,4
+467,Key Lime Green,Citrus,20.35,4
+468,Finger Lime Purple,Citrus,20.55,4
+469,Blood Orange Red,Citrus,20.75,4
+470,Tangerine Orange,Citrus,20.95,4
+471,Mandarin Orange,Citrus,21.15,4
+472,Pomelo Green,Citrus,21.35,4
+473,Citron Yellow,Citrus,21.55,4
+474,Etrog Citron Yellow,Citrus,21.75,4
+475,Buddha's Hand Yellow,Citrus,21.95,4
+476,Bergamot Green,Citrus,22.15,4
+477,Yuzu Yellow,Citrus,22.35,4
+478,Ugli Fruit Yellow,Citrus,22.55,4
+479,Sweet Lime Green,Citrus,22.75,4
+480,Chinotto Orange Fruit,Citrus,22.95,4
+481,Kishumandarin Orange,Citrus,23.15,4
+482,Sudachi Green,Citrus,23.35,4
+483,Desert Lime Green,Citrus,23.55,4
+484,Australian Desert Lime,Citrus,23.75,4
+485,Kaffir Lime Green,Citrus,23.95,4
+486,Pummelo Pink,Citrus,24.15,4
+487,Tangelolo Orange,Citrus,24.35,4
+488,Murcott Mandarin Orange,Citrus,24.55,4
+489,Sunkist Orange Orange,Citrus,24.75,4
+490,Bush Lemon Yellow,Citrus,24.95,4
+491,Eureka Lemon Yellow,Citrus,25.15,4
+492,Carrizo Citrange Orange,Citrus,25.35,4
+493,Eustis Limequat Yellow,Citrus,25.55,4
+494,Meiwa Kumquat Orange,Citrus,25.75,4
+495,Australian Round Lime Green,Citrus,25.95,4
+496,Ponkan Mandarin Orange,Citrus,26.15,4
+497,Sweetie (Pomelit) Green,Citrus,26.35,4
+498,Rangpur Lime Orange,Citrus,26.55,4
+499,Washington Navel Orange,Citrus,26.75,4
+500,Karna Lemon Yellow,Citrus,26.95,4
+501,Rough Lemon Yellow,Citrus,27.15,4
+502,Sudachi Lime Green,Citrus,27.35,4
+503,Jaffa Orange Orange,Citrus,27.55,4
+504,Indio Mandarin Orange,Citrus,27.75,4
+505,Eustis Citrange Orange,Citrus,27.95,4
+506,Australian Finger Lime Green,Citrus,28.15,4
+507,Sunburst Mandarin Orange,Citrus,28.35,4
+508,Seville Orange Red Orange,Citrus,28.55,4
+509,Sanbokan Orange,Citrus,28.75,4
+510,Owari Satsuma Orange,Citrus,28.95,4
+511,Clementine Nules Orange,Citrus,29.15,4
+512,Fukushu Kumquat Orange,Citrus,29.35,4
+513,Keraji Mandarin Orange,Citrus,29.55,4
+514,Ichang Lemon Yellow,Citrus,29.75,4
+515,Australian Red Lime Red,Citrus,29.95,4
+516,Willowleaf Mandarin Orange,Citrus,30.15,4
+517,Orangelo Orange,Citrus,30.35,4
+518,Shekwasha Green,Citrus,30.55,4
+519,Ujukitsu Yellow,Citrus,30.75,4
+520,Chinook Mandarin Orange,Citrus,30.95,4
+521,Ambersweet Orange Orange,Citrus,31.15,4
+522,Eremocitrus Green,Citrus,31.35,4
+523,Kaffir Lime Leaf Green,Citrus,31.55,4
+524,Moro Blood Orange Red,Citrus,31.75,4
+525,Seedless Satsuma Orange,Citrus,31.95,4
+526,Caffin Lime Green,Citrus,32.15,4
+527,Cocktail Grapefruit Pink,Citrus,32.35,4
+528,Sampson Tangelo Orange,Citrus,32.55,4
+529,Fairchild Mandarin Orange,Citrus,32.75,4
+530,Troyer Orange Orange,Citrus,32.95,4
+531,Variegated Pink Lemon Yellow,Citrus,33.15,4
+532,Cleopatra Mandarin Orange,Citrus,33.35,4
+533,Kalamata Orange Orange,Citrus,33.55,4
+534,Sour Orange Green,Citrus,33.75,4
+535,Annona Squamosa Green,Tropical,17.1,13
+536,Jaboticaba Paulista Black,Tropical,17.3,13
+537,Ugni Feijoa Green,Tropical,17.5,13
+538,Sea Grape Green,Tropical,17.7,13
+539,White Guava White,Tropical,17.9,13
+540,Purple Passion Fruit Purple,Tropical,18.1,13
+541,Ice Cream Bean Green,Tropical,18.3,13
+542,Mangaba Yellow,Tropical,18.5,13
+543,Genip Brown,Tropical,18.7,13
+544,Pequi Orange,Tropical,18.9,13
+545,Cupuacu Brown,Tropical,19.1,13
+546,Tucuma Yellow,Tropical,19.3,13
+547,Bacaba Black,Tropical,19.5,13
+548,Sapucaia Nut Brown,Tropical,19.7,13
+549,Genipa Black Yellow,Tropical,19.9,13
+550,Salak Brown,Tropical,20.1,13
+551,Ambarella Green,Tropical,20.3,13
+552,Hala Fruit Yellow,Tropical,20.5,13
+553,Canistel Yellow,Tropical,20.7,13
+554,Mamey Sapote Brown,Tropical,20.9,13
+555,Rambutan Red,Tropical,21.1,13
+556,Bignay Black,Berry,55.1,2
+557,Tiete Plum Purple,Stone Fruit,12.19,0
+558,Black Sapote Black,Tropical,21.3,13
+559,Pomegranate Fig Red,Tropical,21.5,13
+560,Velvet Tamarind Black,Tropical,21.7,13
+561,Sugar Apple Green,Tropical,21.9,13
+562,Wampee Yellow,Tropical,22.1,13
+563,Bael Yellow,Tropical,22.3,13
+564,Monster Fruit Yellow,Tropical,22.5,13
+565,Mountain Apple Red,Tropical,22.7,13
+566,Cocona Red,Tropical,22.9,13
+567,White Sapote Green,Tropical,23.1,13
+568,Pepino Dulce Green,Tropical,23.3,13
+569,Marang Green,Tropical,23.5,13
+570,Cacao Pod Brown,Tropical,23.7,13
+571,Annona Squamosa Yellow,Tropical,23.9,13
+572,Jaboticaba Paulista Green,Tropical,24.1,13
+573,Ugni Feijoa Red,Tropical,24.3,13
+574,Sea Grape Red,Tropical,24.5,13
+575,White Guava Pink,Tropical,24.7,13
+576,Purple Passion Fruit Red,Tropical,24.9,13
+577,Ice Cream Bean Brown,Tropical,25.1,13
+578,Mangaba Red,Tropical,25.3,13
+579,Genip Yellow,Tropical,25.5,13
+580,Pequi Brown,Tropical,25.7,13
+581,Cupuacu Yellow,Tropical,25.9,13
+582,Tucuma Brown,Tropical,26.1,13
+583,Bacaba Red,Tropical,26.3,13
+584,Sapucaia Nut Yellow,Tropical,26.5,13
+585,Genipa Yellow Red,Tropical,26.7,13
+586,Salak Red,Tropical,26.9,13
+587,Ambarella Yellow,Tropical,27.1,13
+588,Hala Fruit Red,Tropical,27.3,13
+589,Canistel Orange,Tropical,27.5,13
+590,Mamey Sapote Red,Tropical,27.7,13
+591,Rambutan Brown,Tropical,27.9,13
+592,Bignay Yellow,Berry,55.3,2
+593,Tiete Plum Red,Stone Fruit,12.39,0
+594,Black Sapote Brown,Tropical,28.1,13
+595,Pomegranate Fig Yellow,Tropical,28.3,13
+596,Velvet Tamarind Red,Tropical,28.5,13
+597,Sugar Apple Yellow,Tropical,28.7,13
+598,Wampee Red,Tropical,28.9,13
+599,Bael Yellow Fruit,Tropical,29.1,13
+600,Monster Fruit Brown,Tropical,29.3,13
+601,Mountain Apple Yellow,Tropical,29.5,13
+602,Cocona Yellow,Tropical,29.7,13
+603,White Sapote Yellow,Tropical,29.9,13
+604,Pepino Dulce Yellow,Tropical,30.1,13
+605,Marang Yellow,Tropical,30.3,13
+606,Cacao Pod Yellow,Tropical,30.5,13
+607,Annona Squamosa Pink,Tropical,30.7,13
+608,Jaboticaba Paulista Red,Tropical,30.9,13
+609,Ugni Feijoa Yellow,Tropical,31.1,13
+610,Sea Grape Yellow,Tropical,31.3,13
+611,White Guava Yellow,Tropical,31.5,13
+612,Purple Passion Yellow,Tropical,31.7,13
+613,Ice Cream Bean Yellow,Tropical,31.9,13
+614,Mangaba Yellow Red,Tropical,32.1,13
+615,Genip Green,Tropical,32.3,13
+616,Pequi Yellow,Tropical,32.5,13
+617,Cupuacu Red,Tropical,32.7,13
+618,Tucuma Red,Tropical,32.9,13
+619,Bacaba Yellow,Tropical,33.1,13
+620,Sapucaia Nut Red,Tropical,33.3,13
+621,Genipa Red,Tropical,33.5,13
+622,Salak Yellow,Tropical,33.7,13
+623,Ambarella Red,Tropical,33.9,13
+624,Hala Fruit Brown,Tropical,34.1,13
+625,Canistel Red,Tropical,34.3,13
+626,Mamey Sapote Yellow,Tropical,34.5,13
+627,Rambutan Yellow,Tropical,34.7,13
+628,Bignay Red Berry,Berry,55.5,2
+629,Tiete Plum Yellow,Stone Fruit,12.59,0
+630,Black Sapote Yellow,Tropical,34.9,13
+631,Pomegranate Fig Brown,Tropical,35.1,13
+632,Velvet Tamarind Yellow,Tropical,35.3,13
+633,Sugar Apple Brown,Tropical,35.5,13
+634,Wampee Brown,Tropical,35.7,13
+635,Bael Yellow Brown,Tropical,35.9,13
+636,Monster Fruit Green,Tropical,36.1,13
+637,Mountain Apple Green,Tropical,36.3,13
+638,Cocona Green,Tropical,36.5,13
+639,White Sapote Brown,Tropical,36.7,13
+640,Pepino Dulce Brown,Tropical,36.9,13
+641,Marang Brown,Tropical,37.1,13
+642,Cacao Pod Red,Tropical,37.3,13
+643,Annona Squamosa Red,Tropical,37.5,13
+644,Jaboticaba Paulista Brown,Tropical,37.7,13
+645,Ugni Feijoa Brown,Tropical,37.9,13
+646,Sea Grape Brown,Tropical,38.1,13
+647,White Guava Brown,Tropical,38.3,13
+648,Purple Passion Brown,Tropical,38.5,13
+649,Ice Cream Bean Red,Tropical,38.7,13
+650,Mangaba Brown,Tropical,38.9,13
+651,Genip Brown Red,Tropical,39.1,13
+652,Pequi Brown Red,Tropical,39.3,13
+653,Cupuacu Brown Red,Tropical,39.5,13
+654,Tucuma Brown Red,Tropical,39.7,13
+655,Bacaba Brown Red,Tropical,39.9,13
+656,Sapucaia Nut Brown Red,Tropical,40.1,13
+657,Genipa Red Brown,Tropical,40.3,13
+658,Salak Brown Red,Tropical,40.5,13
+659,Ambarella Brown Red,Tropical,40.7,13
+660,Hala Fruit Brown Red,Tropical,40.9,13
+661,Canistel Brown Red,Tropical,41.1,13
+662,Mamey Sapote Brown Red,Tropical,41.3,13
+663,Rambutan Brown Red,Tropical,41.5,13
+664,Bignay Brown Red,Berry,55.7,2
+665,Tiete Plum Brown Red,Stone Fruit,12.79,0
+666,Black Sapote Brown Red,Tropical,41.7,13
+667,Pomegranate Fig Brown Red,Tropical,41.9,13
+668,Velvet Tamarind Brown Red,Tropical,42.1,13
+669,Sugar Apple Brown Red,Tropical,42.3,13
+670,Wampee Brown Red,Tropical,42.5,13
+671,Bael Red Yellow,Tropical,42.7,13
+672,Monster Fruit Red,Tropical,42.9,13
+673,Mountain Apple Brown Red,Tropical,43.1,13
+674,Cocona Brown Red,Tropical,43.3,13
+675,White Sapote Brown Red,Tropical,43.5,13
+676,Pepino Dulce Brown Red,Tropical,43.7,13
+677,Marang Brown Red,Tropical,43.9,13
+678,Cacao Pod Brown Red,Tropical,44.1,13
+679,Annona Squamosa Brown Red,Tropical,44.3,13
+680,Jaboticaba Paulista Brown Red,Tropical,44.5,13
+681,Ugni Feijoa Brown Red,Tropical,44.7,13
+682,Sea Grape Brown Red,Tropical,44.9,13
+683,White Guava Brown Red,Tropical,45.1,13
+684,Purple Passion Brown Red,Tropical,45.3,13
+685,Ice Cream Bean Brown Red,Tropical,45.5,13
+686,Mangaba Brown Red,Tropical,45.7,13
+687,Genip Brown Red Yellow,Tropical,45.9,13
+688,Pequi Brown Red Yellow,Tropical,46.1,13
+689,Cupuacu Brown Red Yellow,Tropical,46.3,13
+690,Tucuma Brown Red Yellow,Tropical,46.5,13
+691,Bacaba Brown Red Yellow,Tropical,46.7,13
+692,Sapucaia Nut Brown Red Yellow,Tropical,46.9,13
+693,Genipa Red Yellow,Tropical,47.1,13
+694,Salak Brown Red Yellow,Tropical,47.3,13
+695,Ambarella Brown Red Yellow,Tropical,47.5,13
+696,Hala Fruit Brown Red Yellow,Tropical,47.7,13
+697,Canistel Brown Red Yellow,Tropical,47.9,13
+698,Mamey Sapote Brown Red Yellow,Tropical,48.1,13
+699,Rambutan Red Yellow,Tropical,48.3,13
+700,Bignay Red Yellow,Berry,55.9,2
+701,Tiete Plum Red Yellow,Stone Fruit,12.99,0
+702,Black Sapote Red Yellow,Tropical,48.5,13
+703,Pomegranate Fig Red Yellow,Tropical,48.7,13
+704,Velvet Tamarind Red Yellow,Tropical,48.9,13
+705,Sugar Apple Red Yellow,Tropical,49.1,13
+706,Wampee Red Yellow,Tropical,49.3,13
+707,Bael Red Yellow Green,Tropical,49.5,13
+708,Monster Fruit Red Yellow,Tropical,49.7,13
+709,Mountain Apple Red Yellow,Tropical,49.9,13
+710,Cocona Red Yellow,Tropical,50.1,13
+711,White Sapote Red Yellow,Tropical,50.3,13
+712,Pepino Dulce Red Yellow,Tropical,50.5,13
+713,Marang Red Yellow,Tropical,50.7,13
+714,Cacao Pod Red Yellow,Tropical,50.9,13
+715,Annona Squamosa Red Yellow,Tropical,51.1,13
+716,Jaboticaba Paulista Red Yellow,Tropical,51.3,13
+717,Ugni Feijoa Red Yellow,Tropical,51.5,13
+718,Sea Grape Red Yellow,Tropical,51.7,13
+719,White Guava Red Yellow,Tropical,51.9,13
+720,Purple Passion Red Yellow,Tropical,52.1,13
+721,Ice Cream Bean Red Yellow,Tropical,52.3,13
+722,Mangaba Red Yellow,Tropical,52.5,13
+723,Genip Red Yellow Green,Tropical,52.7,13
+724,Pequi Red Yellow Green,Tropical,52.9,13
+725,Cupuacu Red Yellow Green,Tropical,53.1,13
+726,Tucuma Red Yellow Green,Tropical,53.3,13
+727,Bacaba Red Yellow Green,Tropical,53.5,13
+728,Sapucaia Nut Red Yellow Green,Tropical,53.7,13
+729,Genipa Red Yellow Green,Tropical,53.9,13
+730,Salak Red Yellow Green,Tropical,54.1,13
+731,Ambarella Red Yellow Green,Tropical,54.3,13
+732,Hala Fruit Red Yellow Green,Tropical,54.5,13
+733,Canistel Red Yellow Green,Tropical,54.7,13
+734,Mamey Sapote Red Yellow Green,Tropical,54.9,13
+735,Rambutan Red Yellow Green,Tropical,55.1,13
+736,Bignay Red Yellow Green,Berry,56.1,2
+737,Tiete Plum Red Yellow Green,Stone Fruit,13.19,0
+738,Black Sapote Red Yellow Green,Tropical,55.3,13
+739,Pomegranate Fig Red Yellow Green,Tropical,55.5,13
+740,Velvet Tamarind Red Yellow Green,Tropical,55.7,13
+741,Sugar Apple Red Yellow Green,Tropical,55.9,13
+742,Wampee Red Yellow Green,Tropical,56.1,13
+743,Bael Red Yellow Green Brown,Tropical,56.3,13
+744,Monster Fruit Red Yellow Green,Tropical,56.5,13
+745,Mountain Apple Red Yellow Green,Tropical,56.7,13
+746,Cocona Red Yellow Green,Tropical,56.9,13
+747,White Sapote Red Yellow Green,Tropical,57.1,13
+748,Pepino Dulce Red Yellow Green,Tropical,57.3,13
+749,Marang Red Yellow Green,Tropical,57.5,13
+750,Cacao Pod Red Yellow Green,Tropical,57.7,13
+751,Annona Squamosa Red Yellow Green,Tropical,57.9,13
+752,Jaboticaba Paulista Red Yellow Green,Tropical,58.1,13
+753,Ugni Feijoa Red Yellow Green,Tropical,58.3,13
+754,Sea Grape Red Yellow Green,Tropical,58.5,13
+755,White Guava Red Yellow Green,Tropical,58.7,13
+756,Purple Passion Red Yellow Green,Tropical,58.9,13
+757,Ice Cream Bean Red Yellow Green,Tropical,59.1,13
+758,Mangaba Red Yellow Green,Tropical,59.3,13
+759,Genip Red Yellow Green Brown,Tropical,59.5,13
+760,Pequi Red Yellow Green Brown,Tropical,59.7,13
+761,Cupuacu Red Yellow Green Brown,Tropical,59.9,13
+762,Tucuma Red Yellow Green Brown,Tropical,60.1,13
+763,Bacaba Red Yellow Green Brown,Tropical,60.3,13
+764,Sapucaia Nut Red Yellow Green Brown,Tropical,60.5,13
+765,Genipa Red Yellow Green Brown,Tropical,60.7,13
+766,Salak Red Yellow Green Brown,Tropical,60.9,13
+767,Ambarella Red Yellow Green Brown,Tropical,61.1,13
+768,Hala Fruit Red Yellow Green Brown,Tropical,61.3,13
+769,Canistel Red Yellow Green Brown,Tropical,61.5,13
+770,Mamey Sapote Red Yellow Green Brown,Tropical,61.7,13
+771,Rambutan Red Yellow Green Brown,Tropical,61.9,13
+772,Bignay Red Yellow Green Brown,Berry,56.3,2
+773,Tiete Plum Red Yellow Green Brown,Stone Fruit,13.39,0
+774,Black Sapote Red Yellow Green Brown,Tropical,62.1,13
+775,Pomegranate Fig Red Yellow Green Brown,Tropical,62.3,13
+776,Velvet Tamarind Red Yellow Green Brown,Tropical,62.5,13
+777,Sugar Apple Red Yellow Green Brown,Tropical,62.7,13
+778,Wampee Red Yellow Green Brown,Tropical,62.9,13
+779,Bael Red Yellow Green Brown Yellow,Tropical,63.1,13
+780,Monster Fruit Red Yellow Green Brown,Tropical,63.3,13
+781,Mountain Apple Red Yellow Green Brown,Tropical,63.5,13
+782,Cocona Red Yellow Green Brown,Tropical,63.7,13
+783,White Sapote Red Yellow Green Brown,Tropical,63.9,13
+784,Pepino Dulce Red Yellow Green Brown,Tropical,64.1,13
+785,Marang Red Yellow Green Brown,Tropical,64.3,13
+786,Cacao Pod Red Yellow Green Brown,Tropical,64.5,13
+787,Annona Squamosa Red Yellow Green Brown,Tropical,64.7,13
+788,Jaboticaba Paulista Red Yellow Green Brown,Tropical,64.9,13
+789,Ugni Feijoa Red Yellow Green Brown,Tropical,65.1,13
+790,Sea Grape Red Yellow Green Brown,Tropical,65.3,13
+791,White Guava Red Yellow Green Brown,Tropical,65.5,13
+792,Purple Passion Red Yellow Green Brown,Tropical,65.7,13
+793,Ice Cream Bean Red Yellow Green Brown,Tropical,65.9,13
+794,Mangaba Red Yellow Green Brown,Tropical,66.1,13
+795,Genip Red Yellow Green Brown Red,Tropical,66.3,13
+796,Pequi Red Yellow Green Brown Red,Tropical,66.5,13
+797,Cupuacu Red Yellow Green Brown Red,Tropical,66.7,13
+798,Tucuma Red Yellow Green Brown Red,Tropical,66.9,13
+799,Bacaba Red Yellow Green Brown Red,Tropical,67.1,13
+800,Sapucaia Nut Red Yellow Green Brown Red,Tropical,67.3,13
+801,Genipa Red Yellow Green Brown Red,Tropical,67.5,13
+802,Salak Red Yellow Green Brown Red,Tropical,67.7,13
+803,Ambarella Red Yellow Green Brown Red,Tropical,67.9,13
+804,Hala Fruit Red Yellow Green Brown Red,Tropical,68.1,13
+805,Canistel Red Yellow Green Brown Red,Tropical,68.3,13
+806,Mamey Sapote Red Yellow Green Brown Red,Tropical,68.5,13
+807,Rambutan Red Yellow Green Brown Red,Tropical,68.7,13
+808,Bignay Red Yellow Green Brown Red,Berry,56.5,2
+809,Tiete Plum Red Yellow Green Brown Red,Stone Fruit,13.59,0
+810,Black Sapote Red Yellow Green Brown Red,Tropical,68.9,13
+811,Pomegranate Fig Red Yellow Green Brown Red,Tropical,69.1,13
+812,Velvet Tamarind Red Yellow Green Brown Red,Tropical,69.3,13
+813,Sugar Apple Red Yellow Green Brown Red,Tropical,69.5,13
+814,Wampee Red Yellow Green Brown Red,Tropical,69.7,13
+815,Bael Red Yellow Green Brown Red Yellow,Tropical,69.9,13
+816,Monster Fruit Red Yellow Green Brown Red,Tropical,70.1,13
+817,Mountain Apple Red Yellow Green Brown Red,Tropical,70.3,13
+818,Cocona Red Yellow Green Brown Red,Tropical,70.5,13
+819,White Sapote Red Yellow Green Brown Red,Tropical,70.7,13
+820,Pepino Dulce Red Yellow Green Brown Red,Tropical,70.9,13
+821,Marang Red Yellow Green Brown Red,Tropical,71.1,13
+822,Cacao Pod Red Yellow Green Brown Red,Tropical,71.3,13
+823,Annona Squamosa Red Yellow Green Brown Red,Tropical,71.5,13
+824,Jaboticaba Paulista Red Yellow Green Brown Red,Tropical,71.7,13
+825,Ugni Feijoa Red Yellow Green Brown Red,Tropical,71.9,13
+826,Sea Grape Red Yellow Green Brown Red,Tropical,72.1,13
+827,White Guava Red Yellow Green Brown Red,Tropical,72.3,13
+828,Purple Passion Red Yellow Green Brown Red,Tropical,72.5,13
+829,Ice Cream Bean Red Yellow Green Brown Red,Tropical,72.7,13
+830,Mangaba Red Yellow Green Brown Red,Tropical,72.9,13
+831,Genip Red Yellow Green Brown Red Yellow,Tropical,73.1,13
+832,Pequi Red Yellow Green Brown Red Yellow,Tropical,73.3,13
+833,Cupuacu Red Yellow Green Brown Red Yellow,Tropical,73.5,13
+834,Tucuma Red Yellow Green Brown Red Yellow,Tropical,73.7,13
+835,Bacaba Red Yellow Green Brown Red Yellow,Tropical,73.9,13
+836,Sapucaia Nut Red Yellow Green Brown Red Yellow,Tropical,74.1,13
+837,Genipa Red Yellow Green Brown Red Yellow,Tropical,74.3,13
+838,Salak Red Yellow Green Brown Red Yellow,Tropical,74.5,13
+839,Ambarella Red Yellow Green Brown Red Yellow,Tropical,74.7,13
+840,Hala Fruit Red Yellow Green Brown Red Yellow,Tropical,74.9,13
+841,Canistel Red Yellow Green Brown Red Yellow,Tropical,75.1,13
+842,Mamey Sapote Red Yellow Green Brown Red Yellow,Tropical,75.3,13
+843,Rambutan Red Yellow Green Brown Red Yellow,Tropical,75.5,13
+844,Bignay Red Yellow Green Brown Red Yellow,Berry,56.7,2
+845,Tiete Plum Red Yellow Green Brown Red Yellow,Stone Fruit,13.79,0
+846,Black Sapote Red Yellow Green Brown Red Yellow,Tropical,75.7,13
+847,Pomegranate Fig Red Yellow Green Brown Red Yellow,Tropical,75.9,13
+848,Velvet Tamarind Red Yellow Green Brown Red Yellow,Tropical,76.1,13
+849,Sugar Apple Red Yellow Green Brown Red Yellow,Tropical,76.3,13
+850,Wampee Red Yellow Green Brown Red Yellow,Tropical,76.5,13
+851,Bael Red Yellow Green Brown Red Yellow Green,Tropical,76.7,13
+852,Monster Fruit Red Yellow Green Brown Red Yellow,Tropical,76.9,13
+853,Mountain Apple Red Yellow Green Brown Red Yellow,Tropical,77.1,13
+854,Cocona Red Yellow Green Brown Red Yellow,Tropical,77.3,13
+855,White Sapote Red Yellow Green Brown Red Yellow,Tropical,77.5,13
+856,Pepino Dulce Red Yellow Green Brown Red Yellow,Tropical,77.7,13
+857,Marang Red Yellow Green Brown Red Yellow,Tropical,77.9,13
+858,Cacao Pod Red Yellow Green Brown Red Yellow,Tropical,78.1,13
+859,Annona Squamosa Red Yellow Green Brown Red Yellow,Tropical,78.3,13
+860,Jaboticaba Paulista Red Yellow Green Brown Red Yellow,Tropical,78.5,13
+861,Ugni Feijoa Red Yellow Green Brown Red Yellow,Tropical,78.7,13
+862,Sea Grape Red Yellow Green Brown Red Yellow,Tropical,78.9,13
+863,White Guava Red Yellow Green Brown Red Yellow,Tropical,79.1,13
+864,Purple Passion Red Yellow Green Brown Red Yellow,Tropical,79.3,13
+865,Ice Cream Bean Red Yellow Green Brown Red Yellow,Tropical,79.5,13
+866,Mangaba Red Yellow Green Brown Red Yellow,Tropical,79.7,13
+867,Genip Red Yellow Green Brown Red Yellow Green,Tropical,79.9,13
+868,Pequi Red Yellow Green Brown Red Yellow Green,Tropical,80.1,13
+869,Cupuacu Red Yellow Green Brown Red Yellow Green,Tropical,80.3,13
+870,Tucuma Red Yellow Green Brown Red Yellow Green,Tropical,80.5,13
+871,Bacaba Red Yellow Green Brown Red Yellow Green,Tropical,80.7,13
+872,Sapucaia Nut Red Yellow Green Brown Red Yellow Green,Tropical,80.9,13
+873,Genipa Red Yellow Green Brown Red Yellow Green,Tropical,81.1,13
+874,Salak Red Yellow Green Brown Red Yellow Green,Tropical,81.3,13
+875,Ambarella Red Yellow Green Brown Red Yellow Green,Tropical,81.5,13
+876,Hala Fruit Red Yellow Green Brown Red Yellow Green,Tropical,81.7,13
+877,Canistel Red Yellow Green Brown Red Yellow Green,Tropical,81.9,13
+878,Mamey Sapote Red Yellow Green Brown Red Yellow Green,Tropical,82.1,13
+879,Rambutan Red Yellow Green Brown Red Yellow Green,Tropical,82.3,13
+880,Bignay Red Yellow Green Brown Red Yellow Green,Berry,56.9,2
+881,Tiete Plum Red Yellow Green Brown Red Yellow Green,Stone Fruit,13.99,0
+882,Black Sapote Red Yellow Green Brown Red Yellow Green,Tropical,82.5,13
+883,Pomegranate Fig Red Yellow Green Brown Red Yellow Green,Tropical,82.7,13
+884,Velvet Tamarind Red Yellow Green Brown Red Yellow Green,Tropical,82.9,13
+885,Sugar Apple Red Yellow Green Brown Red Yellow Green,Tropical,83.1,13
+886,Wampee Red Yellow Green Brown Red Yellow Green,Tropical,83.3,13
+887,Bael Red Yellow Green Brown Red Yellow Green Brown,Tropical,83.5,13
+888,Monster Fruit Red Yellow Green Brown Red Yellow Green,Tropical,83.7,13
+889,Mountain Apple Red Yellow Green Brown Red Yellow Green,Tropical,83.9,13
+890,Cocona Red Yellow Green Brown Red Yellow Green,Tropical,84.1,13
+891,White Sapote Red Yellow Green Brown Red Yellow Green,Tropical,84.3,13
+892,Pepino Dulce Red Yellow Green Brown Red Yellow Green,Tropical,84.5,13
+893,Marang Red Yellow Green Brown Red Yellow Green,Tropical,84.7,13
+894,Cacao Pod Red Yellow Green Brown Red Yellow Green,Tropical,84.9,13
+895,Annona Squamosa Red Yellow Green Brown Red Yellow Green,Tropical,85.1,13
+896,Jaboticaba Paulista Red Yellow Green Brown Red Yellow Green,Tropical,85.3,13
+897,Ugni Feijoa Red Yellow Green Brown Red Yellow Green,Tropical,85.5,13
+898,Sea Grape Red Yellow Green Brown Red Yellow Green,Tropical,85.7,13
+899,White Guava Red Yellow Green Brown Red Yellow Green,Tropical,85.9,13
+900,Purple Passion Red Yellow Green Brown Red Yellow Green,Tropical,86.1,13
+fruit_id,fruit_name,category,price_per_kg,storage_temp_celsius
+901,Ice Cream Bean Red Yellow Green Brown Red Yellow Green Brown,Tropical,86.3,13
+902,Mangaba Red Yellow Green Brown Red Yellow Green Brown,Tropical,86.5,13
+903,Genip Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,86.7,13
+904,Pequi Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,86.9,13
+905,Cupuacu Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,87.1,13
+906,Tucuma Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,87.3,13
+907,Bacaba Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,87.5,13
+908,Sapucaia Nut Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,87.7,13
+909,Genipa Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,87.9,13
+910,Salak Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,88.1,13
+911,Ambarella Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,88.3,13
+912,Hala Fruit Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,88.5,13
+913,Canistel Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,88.7,13
+914,Mamey Sapote Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,88.9,13
+915,Rambutan Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,89.1,13
+916,Bignay Red Yellow Green Brown Red Yellow Green Brown Red,Berry,57.1,2
+917,Tiete Plum Red Yellow Green Brown Red Yellow Green Brown Red,Stone Fruit,14.19,0
+918,Black Sapote Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,89.3,13
+919,Pomegranate Fig Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,89.5,13
+920,Velvet Tamarind Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,89.7,13
+921,Sugar Apple Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,89.9,13
+922,Wampee Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,90.1,13
+923,Bael Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,90.3,13
+924,Monster Fruit Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,90.5,13
+925,Mountain Apple Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,90.7,13
+926,Cocona Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,90.9,13
+927,White Sapote Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,91.1,13
+928,Pepino Dulce Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,91.3,13
+929,Marang Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,91.5,13
+930,Cacao Pod Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,91.7,13
+931,Annona Squamosa Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,91.9,13
+932,Jaboticaba Paulista Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,92.1,13
+933,Ugni Feijoa Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,92.3,13
+934,Sea Grape Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,92.5,13
+935,White Guava Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,92.7,13
+936,Purple Passion Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,92.9,13
+937,Ice Cream Bean Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,93.1,13
+938,Mangaba Red Yellow Green Brown Red Yellow Green Brown Red,Tropical,93.3,13
+939,Genip Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,93.5,13
+940,Pequi Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,93.7,13
+941,Cupuacu Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,93.9,13
+942,Tucuma Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,94.1,13
+943,Bacaba Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,94.3,13
+944,Sapucaia Nut Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,94.5,13
+945,Genipa Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,94.7,13
+946,Salak Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,94.9,13
+947,Ambarella Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,95.1,13
+948,Hala Fruit Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,95.3,13
+949,Canistel Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,95.5,13
+950,Mamey Sapote Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,95.7,13
+951,Rambutan Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,95.9,13
+952,Bignay Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Berry,57.3,2
+953,Tiete Plum Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Stone Fruit,14.39,0
+954,Black Sapote Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,96.1,13
+955,Pomegranate Fig Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,96.3,13
+956,Velvet Tamarind Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,96.5,13
+957,Sugar Apple Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,96.7,13
+958,Wampee Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,96.9,13
+959,Bael Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,97.1,13
+960,Monster Fruit Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,97.3,13
+961,Mountain Apple Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,97.5,13
+962,Cocona Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,97.7,13
+963,White Sapote Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,97.9,13
+964,Pepino Dulce Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,98.1,13
+965,Marang Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,98.3,13
+966,Cacao Pod Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,98.5,13
+967,Annona Squamosa Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,98.7,13
+968,Jaboticaba Paulista Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,98.9,13
+969,Ugni Feijoa Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,99.1,13
+970,Sea Grape Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,99.3,13
+971,White Guava Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,99.5,13
+972,Purple Passion Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,99.7,13
+973,Ice Cream Bean Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,99.9,13
+974,Mangaba Red Yellow Green Brown Red Yellow Green Brown Red Yellow,Tropical,100.1,13
+975,Genip Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,100.3,13
+976,Pequi Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,100.5,13
+977,Cupuacu Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,100.7,13
+978,Tucuma Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,100.9,13
+979,Bacaba Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,101.1,13
+980,Sapucaia Nut Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,101.3,13
+981,Genipa Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,101.5,13
+982,Salak Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,101.7,13
+983,Ambarella Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,101.9,13
+984,Hala Fruit Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,102.1,13
+985,Canistel Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,102.3,13
+986,Mamey Sapote Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,102.5,13
+987,Rambutan Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,102.7,13
+988,Bignay Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Berry,57.5,2
+989,Tiete Plum Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Stone Fruit,14.59,0
+990,Black Sapote Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,102.9,13
+991,Pomegranate Fig Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,103.1,13
+992,Velvet Tamarind Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,103.3,13
+993,Sugar Apple Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,103.5,13
+994,Wampee Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,103.7,13
+995,Bael Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green Brown,Tropical,103.9,13
+996,Monster Fruit Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,104.1,13
+997,Mountain Apple Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,104.3,13
+998,Cocona Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,104.5,13
+999,White Sapote Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,104.7,13
+1000,Pepino Dulce Red Yellow Green Brown Red Yellow Green Brown Red Yellow Green,Tropical,104.9,13

@@ -1,0 +1,100 @@
+product_id, productName, category, price, stockquantity
+2,LED TV,Television,899.00,45
+3,Noise Cancelling Headphones,Audio,179.50,320
+4,Gaming Laptop G7,Computing,1350.75,80
+5,Portable Power Bank,Mobile,29.99,510
+6,Video Game Console X,Gaming,499.00,25
+7,Mirrorless Camera M50,Photography,689.99,60
+8,Smart Speaker Echo Dot, Smart Home,39.00,400
+9,External SSD 2TB,Storage,149.90,190
+10,Robot Vacuum Cleaner V2,Home Appliance,349.50,95
+11,Ultra-Slim Tablet 11-inch,Mobile,450.00,110
+12,Wireless Keyboard and Mouse,Computing,45.99,750
+13,Premium Soundbar 3.1,Audio,299.99,155
+14,Security Camera Outdoor, Smart Home,85.50,210
+15,Office Monitor 27,Computing,289.00,120
+16,Digital Drawing Tablet,Computing,59.95,300
+17,Smart Kettle, Home Appliance,55.00,280
+18,Smartphone Charger 65W,Mobile,19.99,900
+19,Studio Monitor Headphones,Audio,299.00,70
+20,Portable Projector Mini,Television,199.50,90
+21,Fitness Tracker Band,Wearables,79.00,450
+22,OLED TV 55-inch,Television,1499.99,30
+23,In-Ear Sport Earbuds,Audio,89.99,600
+24,Budget Desktop PC,Computing,550.00,130
+25,USB-C Hub 7-in-1,Peripherals,19.50,1100
+26,Gaming Mouse RGB,Gaming,45.00,920
+27,Drone with 4K Camera,Photography,799.00,40
+28,Smart Plug 2-Pack,Smart Home,25.99,1500
+29,Internal HDD 4TB,Storage,79.99,250
+30,Air Purifier Large Room, Home Appliance,220.50,70
+31,Foldable Smartphone,Mobile,1299.00,55
+32,Mechanical Keyboard 87-Key,Computing,110.00,200
+33,Home Theater Receiver 7.2,Audio,450.00,55
+34,Smart Thermostat, Smart Home,125.00,310
+35,"Curved Gaming Monitor 32""",Computing,399.99,90
+36,Graphics Tablet Entry,Computing,35.90,420
+37,Espresso Machine Smart, Home Appliance,599.00,40
+38,Car Charger Dual USB,Mobile,12.99,1500
+39,Vinyl Turntable Classic,Audio,185.00,160
+40,Soundbar Budget Model,Television,99.99,280
+41,Hybrid Smartwatch,Wearables,189.00,180
+42,QLED TV 75-inch,Television,1899.00,20
+43,Over-Ear Hi-Fi Headphones,Audio,450.00,45
+44,Mini PC Stick,Computing,199.99,220
+45,Webcam 1080p HD,Peripherals,49.50,800
+46,Gaming Headset Wired,Gaming,79.99,350
+47,Portable Photo Printer,Photography,120.00,140
+48,Smart Light Bulb 4-Pack,Smart Home,35.00,1200
+49,MicroSD Card 512GB,Storage,45.00,700
+50,Cordless Handheld Vacuum, Home Appliance,139.99,170
+51,Entry-Level Smartphone,Mobile,199.00,350
+52,All-in-One Printer,Computing,150.00,210
+53,Portable CD Player,Audio,55.00,380
+54,Smart Lock Keyless, Smart Home,179.00,130
+55,"Ultrawide Monitor 49""",Computing,799.00,65
+56,External Blu-ray Drive,Peripherals,65.00,240
+57,Controller Pro for Console, Gaming,69.99,300
+58,Digital Voice Recorder,Audio,49.99,500
+59,Network Attached Storage (NAS) 8TB,Storage,399.50,30
+60,Sous Vide Cooker, Home Appliance,99.00,160
+61,Mid-Range Smartphone,Mobile,499.00,180
+62,Laptop Cooling Pad,Computing,25.99,550
+63,Bluetooth Speaker Mini,Audio,39.00,700
+64,Smart Wi-Fi Router, Smart Home,89.00,410
+65,Docking Station USB-C,Computing,120.00,190
+66,External Hard Drive 2TB,Storage,59.99,480
+67,Dash Cam Front/Rear,Mobile,110.00,220
+68,Digital Photo Frame, Photography,75.00,290
+69,E-Scooter Electric,Mobile,399.00,45
+70,Handheld GPS Device,Mobile,150.00,130
+71,Wireless Charging Pad,Mobile,19.99,1000
+72,Wireless Mouse Silent Click,Computing,15.50,1100
+73,Gaming Chair Ergonomic,Gaming,250.00,70
+74,Video Doorbell Pro,Smart Home,199.00,180
+75,Portable Scanner,Peripherals,85.00,140
+76,Home Mesh Wi-Fi System, Smart Home,199.00,210
+77,Solar Panel Charger,Mobile,45.00,330
+78,Portable DAB Radio,Audio,65.00,260
+79,Smart Scale Bluetooth,Wearables,49.99,390
+80,Electric Toothbrush Sonic, Home Appliance,69.00,420
+81,High-End Graphics Card,Computing,650.00,15
+82,Wireless Presenter Remote,Peripherals,29.99,650
+83,Gaming Keyboard Mechanical,Gaming,99.99,250
+84,Weather Station Wireless, Smart Home,75.00,170
+85,Desktop Microphone USB,Audio,55.00,310
+86,Laptop Backpack Anti-Theft,Peripherals,59.99,280
+87,Smart Water Bottle,Wearables,45.00,360
+88,Action Figure Camera Mount,Photography,15.00,550
+89,E-Book Reader Oasis,Mobile,279.00,100
+90,Air Fryer Digital, Home Appliance,120.00,110
+91,Premium Smartphone Model Y,Mobile,999.00,90
+92,Mini Projector LED,Television,85.00,180
+93,Headphone Stand with Charger,Audio,35.00,430
+94,Smart Blood Pressure Monitor,Wearables,65.00,210
+95,Desktop PC Tower Barebone,Computing,350.00,40
+96,"Gaming Monitor 24"" 144Hz",Gaming,220.00,105
+97,Instant Film Camera,Photography,99.00,150
+98,Smart Window Cleaner Robot, Home Appliance,280.00,60
+99,Portable SSD 500GB,Storage,79.00,290
+100,Universal Remote Control, Smart Home,45.00,380

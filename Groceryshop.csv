@@ -1,0 +1,900 @@
+Order_id,product_id,shopName,Customer_id,paymentMethod
+2,105,QuickMart,202,Cash
+3,110,FreshFoods,201,Debit Card
+4,103,DailyGoods,203,UPI
+5,101,DailyGoods,204,Credit Card
+6,108,FreshFoods,205,Cash
+7,102,QuickMart,203,UPI
+8,107,DailyGoods,206,Debit Card
+9,104,FreshFoods,207,Credit Card
+10,109,QuickMart,201,Cash
+11,105,DailyGoods,208,Credit Card
+12,110,QuickMart,209,UPI
+13,103,FreshFoods,210,Cash
+14,106,QuickMart,208,Debit Card
+15,101,FreshFoods,211,Credit Card
+16,108,DailyGoods,209,UPI
+17,102,QuickMart,212,Cash
+18,107,FreshFoods,213,Debit Card
+19,104,DailyGoods,210,Credit Card
+20,109,QuickMart,214,UPI
+21,105,FreshFoods,215,Cash
+22,110,DailyGoods,211,Debit Card
+23,103,QuickMart,216,Credit Card
+24,106,DailyGoods,217,UPI
+25,101,FreshFoods,218,Cash
+26,108,QuickMart,212,Debit Card
+27,102,DailyGoods,219,Credit Card
+28,107,FreshFoods,220,UPI
+29,104,QuickMart,213,Cash
+30,109,DailyGoods,221,Debit Card
+31,105,FreshFoods,222,Credit Card
+32,110,QuickMart,214,UPI
+33,103,DailyGoods,223,Cash
+34,106,FreshFoods,224,Debit Card
+35,101,QuickMart,215,Credit Card
+36,108,DailyGoods,225,UPI
+37,102,FreshFoods,226,Cash
+38,107,QuickMart,216,Debit Card
+39,104,DailyGoods,227,Credit Card
+40,109,FreshFoods,228,UPI
+41,105,QuickMart,217,Cash
+42,110,DailyGoods,229,Debit Card
+43,103,FreshFoods,230,Credit Card
+44,106,QuickMart,218,UPI
+45,101,DailyGoods,231,Cash
+46,108,FreshFoods,219,Debit Card
+47,102,QuickMart,232,Credit Card
+48,107,DailyGoods,233,UPI
+49,104,FreshFoods,220,Cash
+50,109,QuickMart,234,Debit Card
+51,105,DailyGoods,235,Credit Card
+52,110,FreshFoods,221,UPI
+53,103,QuickMart,236,Cash
+54,106,DailyGoods,237,Debit Card
+55,101,FreshFoods,222,Credit Card
+56,108,QuickMart,238,UPI
+57,102,DailyGoods,239,Cash
+58,107,FreshFoods,223,Debit Card
+59,104,QuickMart,240,Credit Card
+60,109,DailyGoods,241,UPI
+61,105,FreshFoods,224,Cash
+62,110,QuickMart,242,Debit Card
+63,103,DailyGoods,243,Credit Card
+64,106,FreshFoods,225,UPI
+65,101,QuickMart,244,Cash
+66,108,DailyGoods,226,Debit Card
+67,102,FreshFoods,245,Credit Card
+68,107,QuickMart,227,UPI
+69,104,DailyGoods,246,Cash
+70,109,FreshFoods,228,Debit Card
+71,105,QuickMart,247,Credit Card
+72,110,DailyGoods,229,UPI
+73,103,FreshFoods,248,Cash
+74,106,QuickMart,230,Debit Card
+75,101,DailyGoods,249,Credit Card
+76,108,FreshFoods,231,UPI
+77,102,QuickMart,250,Cash
+78,107,DailyGoods,232,Debit Card
+79,104,FreshFoods,251,Credit Card
+80,109,QuickMart,233,UPI
+81,105,DailyGoods,252,Cash
+82,110,FreshFoods,234,Debit Card
+83,103,QuickMart,253,Credit Card
+84,106,DailyGoods,235,UPI
+85,101,FreshFoods,254,Cash
+86,108,QuickMart,236,Debit Card
+87,102,DailyGoods,255,Credit Card
+88,107,FreshFoods,237,UPI
+89,104,QuickMart,256,Cash
+90,109,DailyGoods,238,Debit Card
+91,105,FreshFoods,257,Credit Card
+92,110,QuickMart,239,UPI
+93,103,DailyGoods,258,Cash
+94,106,FreshFoods,240,Debit Card
+95,101,QuickMart,259,Credit Card
+96,108,DailyGoods,241,UPI
+97,102,FreshFoods,260,Cash
+98,107,QuickMart,242,Debit Card
+99,104,DailyGoods,261,Credit Card
+100,109,FreshFoods,243,UPI
+101,105,QuickMart,262,Cash
+102,110,DailyGoods,244,Debit Card
+103,103,FreshFoods,263,Credit Card
+104,106,QuickMart,245,UPI
+105,101,DailyGoods,264,Cash
+106,108,FreshFoods,246,Debit Card
+107,102,QuickMart,265,Credit Card
+108,107,DailyGoods,247,UPI
+109,104,FreshFoods,266,Cash
+110,109,QuickMart,248,Debit Card
+111,105,DailyGoods,267,Credit Card
+112,110,FreshFoods,249,UPI
+113,103,QuickMart,268,Cash
+114,106,DailyGoods,250,Debit Card
+115,101,FreshFoods,269,Credit Card
+116,108,QuickMart,251,UPI
+117,102,DailyGoods,270,Cash
+118,107,FreshFoods,252,Debit Card
+119,104,QuickMart,271,Credit Card
+120,109,DailyGoods,253,UPI
+121,105,FreshFoods,272,Cash
+122,110,QuickMart,254,Debit Card
+123,103,DailyGoods,273,Credit Card
+124,106,FreshFoods,255,UPI
+125,101,QuickMart,274,Cash
+126,108,DailyGoods,256,Debit Card
+127,102,FreshFoods,275,Credit Card
+128,107,QuickMart,257,UPI
+129,104,DailyGoods,276,Cash
+130,109,FreshFoods,258,Debit Card
+131,105,QuickMart,277,Credit Card
+132,110,DailyGoods,259,UPI
+133,103,FreshFoods,278,Cash
+134,106,QuickMart,260,Debit Card
+135,101,DailyGoods,279,Credit Card
+136,108,FreshFoods,261,UPI
+137,102,QuickMart,280,Cash
+138,107,DailyGoods,262,Debit Card
+139,104,FreshFoods,281,Credit Card
+140,109,QuickMart,263,UPI
+141,105,DailyGoods,282,Cash
+142,110,FreshFoods,264,Debit Card
+143,103,QuickMart,283,Credit Card
+144,106,DailyGoods,265,UPI
+145,101,FreshFoods,284,Cash
+146,108,QuickMart,266,Debit Card
+147,102,DailyGoods,285,Credit Card
+148,107,FreshFoods,267,UPI
+149,104,QuickMart,286,Cash
+150,109,DailyGoods,268,Debit Card
+151,105,FreshFoods,287,Credit Card
+152,110,QuickMart,269,UPI
+153,103,DailyGoods,288,Cash
+154,106,FreshFoods,270,Debit Card
+155,101,QuickMart,289,Credit Card
+156,108,DailyGoods,271,UPI
+157,102,FreshFoods,290,Cash
+158,107,QuickMart,272,Debit Card
+159,104,DailyGoods,291,Credit Card
+160,109,FreshFoods,273,UPI
+161,105,QuickMart,292,Cash
+162,110,DailyGoods,274,Debit Card
+163,103,FreshFoods,293,Credit Card
+164,106,QuickMart,275,UPI
+165,101,DailyGoods,294,Cash
+166,108,FreshFoods,276,Debit Card
+167,102,QuickMart,295,Credit Card
+168,107,DailyGoods,277,UPI
+169,104,FreshFoods,296,Cash
+170,109,QuickMart,278,Debit Card
+171,105,DailyGoods,297,Credit Card
+172,110,FreshFoods,279,UPI
+173,103,QuickMart,298,Cash
+174,106,DailyGoods,280,Debit Card
+175,101,FreshFoods,299,Credit Card
+176,108,QuickMart,281,UPI
+177,102,DailyGoods,300,Cash
+178,107,FreshFoods,282,Debit Card
+179,104,QuickMart,301,Credit Card
+180,109,DailyGoods,283,UPI
+181,105,FreshFoods,302,Cash
+182,110,QuickMart,284,Debit Card
+183,103,DailyGoods,303,Credit Card
+184,106,FreshFoods,285,UPI
+185,101,QuickMart,304,Cash
+186,108,DailyGoods,286,Debit Card
+187,102,FreshFoods,305,Credit Card
+188,107,QuickMart,287,UPI
+189,104,DailyGoods,306,Cash
+190,109,FreshFoods,288,Debit Card
+191,105,QuickMart,307,Credit Card
+192,110,DailyGoods,289,UPI
+193,103,FreshFoods,308,Cash
+194,106,QuickMart,290,Debit Card
+195,101,DailyGoods,309,Credit Card
+196,108,FreshFoods,291,UPI
+197,102,QuickMart,310,Cash
+198,107,DailyGoods,292,Debit Card
+199,104,FreshFoods,311,Credit Card
+200,109,QuickMart,293,UPI
+201,105,DailyGoods,312,Cash
+202,110,FreshFoods,294,Debit Card
+203,103,QuickMart,313,Credit Card
+204,106,DailyGoods,295,UPI
+205,101,FreshFoods,314,Cash
+206,108,QuickMart,296,Debit Card
+207,102,DailyGoods,315,Credit Card
+208,107,FreshFoods,297,UPI
+209,104,QuickMart,316,Cash
+210,109,DailyGoods,298,Debit Card
+211,105,FreshFoods,317,Credit Card
+212,110,QuickMart,299,UPI
+213,103,DailyGoods,318,Cash
+214,106,FreshFoods,300,Debit Card
+215,101,QuickMart,319,Credit Card
+216,108,DailyGoods,301,UPI
+217,102,FreshFoods,320,Cash
+218,107,QuickMart,302,Debit Card
+219,104,DailyGoods,321,Credit Card
+220,109,FreshFoods,303,UPI
+221,105,QuickMart,322,Cash
+222,110,DailyGoods,304,Debit Card
+223,103,FreshFoods,323,Credit Card
+224,106,QuickMart,305,UPI
+225,101,DailyGoods,324,Cash
+226,108,FreshFoods,306,Debit Card
+227,102,QuickMart,325,Credit Card
+228,107,DailyGoods,307,UPI
+229,104,FreshFoods,326,Cash
+230,109,QuickMart,308,Debit Card
+231,105,DailyGoods,327,Credit Card
+232,110,FreshFoods,309,UPI
+233,103,QuickMart,328,Cash
+234,106,DailyGoods,310,Debit Card
+235,101,FreshFoods,329,Credit Card
+236,108,QuickMart,311,UPI
+237,102,DailyGoods,330,Cash
+238,107,FreshFoods,312,Debit Card
+239,104,QuickMart,331,Credit Card
+240,109,DailyGoods,313,UPI
+241,105,FreshFoods,332,Cash
+242,110,QuickMart,314,Debit Card
+243,103,DailyGoods,333,Credit Card
+244,106,FreshFoods,315,UPI
+245,101,QuickMart,334,Cash
+246,108,DailyGoods,316,Debit Card
+247,102,FreshFoods,335,Credit Card
+248,107,QuickMart,317,UPI
+249,104,DailyGoods,336,Cash
+250,109,FreshFoods,318,Debit Card
+251,105,QuickMart,337,Credit Card
+252,110,DailyGoods,319,UPI
+253,103,FreshFoods,338,Cash
+254,106,QuickMart,320,Debit Card
+255,101,DailyGoods,339,Credit Card
+256,108,FreshFoods,321,UPI
+257,102,QuickMart,340,Cash
+258,107,DailyGoods,322,Debit Card
+259,104,FreshFoods,341,Credit Card
+260,109,QuickMart,323,UPI
+261,105,DailyGoods,342,Cash
+262,110,FreshFoods,324,Debit Card
+263,103,QuickMart,343,Credit Card
+264,106,DailyGoods,325,UPI
+265,101,FreshFoods,344,Cash
+266,108,QuickMart,326,Debit Card
+267,102,DailyGoods,345,Credit Card
+268,107,FreshFoods,327,UPI
+269,104,QuickMart,346,Cash
+270,109,DailyGoods,328,Debit Card
+271,105,FreshFoods,347,Credit Card
+272,110,QuickMart,329,UPI
+273,103,DailyGoods,348,Cash
+274,106,FreshFoods,330,Debit Card
+275,101,QuickMart,349,Credit Card
+276,108,DailyGoods,331,UPI
+277,102,FreshFoods,350,Cash
+278,107,QuickMart,332,Debit Card
+279,104,DailyGoods,351,Credit Card
+280,109,FreshFoods,333,UPI
+281,105,QuickMart,352,Cash
+282,110,DailyGoods,334,Debit Card
+283,103,FreshFoods,353,Credit Card
+284,106,QuickMart,335,UPI
+285,101,DailyGoods,354,Cash
+286,108,FreshFoods,336,Debit Card
+287,102,QuickMart,355,Credit Card
+288,107,DailyGoods,337,UPI
+289,104,FreshFoods,356,Cash
+290,109,QuickMart,338,Debit Card
+291,105,DailyGoods,357,Credit Card
+292,110,FreshFoods,339,UPI
+293,103,QuickMart,358,Cash
+294,106,DailyGoods,340,Debit Card
+295,101,FreshFoods,359,Credit Card
+296,108,QuickMart,341,UPI
+297,102,DailyGoods,360,Cash
+298,107,FreshFoods,342,Debit Card
+299,104,QuickMart,361,Credit Card
+300,109,DailyGoods,343,UPI
+301,105,FreshFoods,362,Cash
+302,110,QuickMart,344,Debit Card
+303,103,DailyGoods,363,Credit Card
+304,106,FreshFoods,345,UPI
+305,101,QuickMart,364,Cash
+306,108,DailyGoods,346,Debit Card
+307,102,FreshFoods,365,Credit Card
+308,107,QuickMart,347,UPI
+309,104,DailyGoods,366,Cash
+310,109,FreshFoods,348,Debit Card
+311,105,QuickMart,367,Credit Card
+312,110,DailyGoods,349,UPI
+313,103,FreshFoods,368,Cash
+314,106,QuickMart,350,Debit Card
+315,101,DailyGoods,369,Credit Card
+316,108,FreshFoods,351,UPI
+317,102,QuickMart,370,Cash
+318,107,DailyGoods,352,Debit Card
+319,104,FreshFoods,371,Credit Card
+320,109,QuickMart,353,UPI
+321,105,DailyGoods,372,Cash
+322,110,FreshFoods,354,Debit Card
+323,103,QuickMart,373,Credit Card
+324,106,DailyGoods,355,UPI
+325,101,FreshFoods,374,Cash
+326,108,QuickMart,356,Debit Card
+327,102,DailyGoods,375,Credit Card
+328,107,FreshFoods,357,UPI
+329,104,QuickMart,376,Cash
+330,109,DailyGoods,358,Debit Card
+331,105,FreshFoods,377,Credit Card
+332,110,QuickMart,359,UPI
+333,103,DailyGoods,378,Cash
+334,106,FreshFoods,360,Debit Card
+335,101,QuickMart,379,Credit Card
+336,108,DailyGoods,361,UPI
+337,102,FreshFoods,380,Cash
+338,107,QuickMart,362,Debit Card
+339,104,DailyGoods,381,Credit Card
+340,109,FreshFoods,363,UPI
+341,105,QuickMart,382,Cash
+342,110,DailyGoods,364,Debit Card
+343,103,FreshFoods,383,Credit Card
+344,106,QuickMart,365,UPI
+345,101,DailyGoods,384,Cash
+346,108,FreshFoods,366,Debit Card
+347,102,QuickMart,385,Credit Card
+348,107,DailyGoods,367,UPI
+349,104,FreshFoods,386,Cash
+350,109,QuickMart,368,Debit Card
+351,105,DailyGoods,387,Credit Card
+352,110,FreshFoods,369,UPI
+353,103,QuickMart,388,Cash
+354,106,DailyGoods,370,Debit Card
+355,101,FreshFoods,389,Credit Card
+356,108,QuickMart,371,UPI
+357,102,DailyGoods,390,Cash
+358,107,FreshFoods,372,Debit Card
+359,104,QuickMart,391,Credit Card
+360,109,DailyGoods,373,UPI
+361,105,FreshFoods,392,Cash
+362,110,QuickMart,374,Debit Card
+363,103,DailyGoods,393,Credit Card
+364,106,FreshFoods,375,UPI
+365,101,QuickMart,394,Cash
+366,108,DailyGoods,376,Debit Card
+367,102,FreshFoods,395,Credit Card
+368,107,QuickMart,377,UPI
+369,104,DailyGoods,396,Cash
+370,109,FreshFoods,378,Debit Card
+371,105,QuickMart,397,Credit Card
+372,110,DailyGoods,379,UPI
+373,103,FreshFoods,398,Cash
+374,106,QuickMart,380,Debit Card
+375,101,DailyGoods,399,Credit Card
+376,108,FreshFoods,381,UPI
+377,102,QuickMart,400,Cash
+378,107,DailyGoods,382,Debit Card
+379,104,FreshFoods,401,Credit Card
+380,109,QuickMart,383,UPI
+381,105,DailyGoods,402,Cash
+382,110,FreshFoods,384,Debit Card
+383,103,QuickMart,403,Credit Card
+384,106,DailyGoods,385,UPI
+385,101,FreshFoods,404,Cash
+386,108,QuickMart,386,Debit Card
+387,102,DailyGoods,405,Credit Card
+388,107,FreshFoods,387,UPI
+389,104,QuickMart,406,Cash
+390,109,DailyGoods,388,Debit Card
+391,105,FreshFoods,407,Credit Card
+392,110,QuickMart,389,UPI
+393,103,DailyGoods,408,Cash
+394,106,FreshFoods,390,Debit Card
+395,101,QuickMart,409,Credit Card
+396,108,DailyGoods,391,UPI
+397,102,FreshFoods,410,Cash
+398,107,QuickMart,392,Debit Card
+399,104,DailyGoods,411,Credit Card
+400,109,FreshFoods,393,UPI
+401,105,QuickMart,412,Cash
+402,110,DailyGoods,394,Debit Card
+403,103,FreshFoods,413,Credit Card
+404,106,QuickMart,395,UPI
+405,101,DailyGoods,414,Cash
+406,108,FreshFoods,396,Debit Card
+407,102,QuickMart,415,Credit Card
+408,107,DailyGoods,397,UPI
+409,104,FreshFoods,416,Cash
+410,109,QuickMart,398,Debit Card
+411,105,DailyGoods,417,Credit Card
+412,110,FreshFoods,399,UPI
+413,103,QuickMart,418,Cash
+414,106,DailyGoods,400,Debit Card
+415,101,FreshFoods,419,Credit Card
+416,108,QuickMart,401,UPI
+417,102,DailyGoods,420,Cash
+418,107,FreshFoods,402,Debit Card
+419,104,QuickMart,421,Credit Card
+420,109,DailyGoods,403,UPI
+421,105,FreshFoods,422,Cash
+422,110,QuickMart,404,Debit Card
+423,103,DailyGoods,423,Credit Card
+424,106,FreshFoods,405,UPI
+425,101,QuickMart,424,Cash
+426,108,DailyGoods,406,Debit Card
+427,102,FreshFoods,425,Credit Card
+428,107,QuickMart,407,UPI
+429,104,DailyGoods,426,Cash
+430,109,FreshFoods,408,Debit Card
+431,105,QuickMart,427,Credit Card
+432,110,DailyGoods,409,UPI
+433,103,FreshFoods,428,Cash
+434,106,QuickMart,410,Debit Card
+435,101,DailyGoods,429,Credit Card
+436,108,FreshFoods,411,UPI
+437,102,QuickMart,430,Cash
+438,107,DailyGoods,412,Debit Card
+439,104,FreshFoods,431,Credit Card
+440,109,QuickMart,413,UPI
+441,105,DailyGoods,432,Cash
+442,110,FreshFoods,414,Debit Card
+443,103,QuickMart,433,Credit Card
+444,106,DailyGoods,415,UPI
+445,101,FreshFoods,434,Cash
+446,108,QuickMart,416,Debit Card
+447,102,DailyGoods,435,Credit Card
+448,107,FreshFoods,417,UPI
+449,104,QuickMart,436,Cash
+450,109,DailyGoods,418,Debit Card
+451,105,FreshFoods,437,Credit Card
+452,110,QuickMart,419,UPI
+453,103,DailyGoods,438,Cash
+454,106,FreshFoods,420,Debit Card
+455,101,QuickMart,439,Credit Card
+456,108,DailyGoods,421,UPI
+457,102,FreshFoods,440,Cash
+458,107,QuickMart,422,Debit Card
+459,104,DailyGoods,441,Credit Card
+460,109,FreshFoods,423,UPI
+461,105,QuickMart,442,Cash
+462,110,DailyGoods,424,Debit Card
+463,103,FreshFoods,443,Credit Card
+464,106,QuickMart,425,UPI
+465,101,DailyGoods,444,Cash
+466,108,FreshFoods,426,Debit Card
+467,102,QuickMart,445,Credit Card
+468,107,DailyGoods,427,UPI
+469,104,FreshFoods,446,Cash
+470,109,QuickMart,428,Debit Card
+471,105,DailyGoods,447,Credit Card
+472,110,FreshFoods,429,UPI
+473,103,QuickMart,448,Cash
+474,106,DailyGoods,430,Debit Card
+475,101,FreshFoods,449,Credit Card
+476,108,QuickMart,431,UPI
+477,102,DailyGoods,450,Cash
+478,107,FreshFoods,432,Debit Card
+479,104,QuickMart,451,Credit Card
+480,109,DailyGoods,433,UPI
+481,105,FreshFoods,452,Cash
+482,110,QuickMart,434,Debit Card
+483,103,DailyGoods,453,Credit Card
+484,106,FreshFoods,435,UPI
+485,101,QuickMart,454,Cash
+486,108,DailyGoods,436,Debit Card
+487,102,FreshFoods,455,Credit Card
+488,107,QuickMart,437,UPI
+489,104,DailyGoods,456,Cash
+490,109,FreshFoods,438,Debit Card
+491,105,QuickMart,457,Credit Card
+492,110,DailyGoods,439,UPI
+493,103,FreshFoods,458,Cash
+494,106,QuickMart,440,Debit Card
+495,101,DailyGoods,459,Credit Card
+496,108,FreshFoods,441,UPI
+497,102,QuickMart,460,Cash
+498,107,DailyGoods,442,Debit Card
+499,104,FreshFoods,461,Credit Card
+500,109,QuickMart,443,UPI
+501,105,DailyGoods,462,Cash
+502,110,FreshFoods,444,Debit Card
+503,103,QuickMart,463,Credit Card
+504,106,DailyGoods,445,UPI
+505,101,FreshFoods,464,Cash
+506,108,QuickMart,446,Debit Card
+507,102,DailyGoods,465,Credit Card
+508,107,FreshFoods,447,UPI
+509,104,QuickMart,466,Cash
+510,109,DailyGoods,448,Debit Card
+511,105,FreshFoods,467,Credit Card
+512,110,QuickMart,449,UPI
+513,103,DailyGoods,468,Cash
+514,106,FreshFoods,450,Debit Card
+515,101,QuickMart,469,Credit Card
+516,108,DailyGoods,451,UPI
+517,102,FreshFoods,470,Cash
+518,107,QuickMart,452,Debit Card
+519,104,DailyGoods,471,Credit Card
+520,109,FreshFoods,453,UPI
+521,105,QuickMart,472,Cash
+522,110,DailyGoods,454,Debit Card
+523,103,FreshFoods,473,Credit Card
+524,106,QuickMart,455,UPI
+525,101,DailyGoods,474,Cash
+526,108,FreshFoods,456,Debit Card
+527,102,QuickMart,475,Credit Card
+528,107,DailyGoods,457,UPI
+529,104,FreshFoods,476,Cash
+530,109,QuickMart,458,Debit Card
+531,105,DailyGoods,477,Credit Card
+532,110,FreshFoods,459,UPI
+533,103,QuickMart,478,Cash
+534,106,DailyGoods,460,Debit Card
+535,101,FreshFoods,479,Credit Card
+536,108,QuickMart,461,UPI
+537,102,DailyGoods,480,Cash
+538,107,FreshFoods,462,Debit Card
+539,104,QuickMart,481,Credit Card
+540,109,DailyGoods,463,UPI
+541,105,FreshFoods,482,Cash
+542,110,QuickMart,464,Debit Card
+543,103,DailyGoods,483,Credit Card
+544,106,FreshFoods,465,UPI
+545,101,QuickMart,484,Cash
+546,108,DailyGoods,466,Debit Card
+547,102,FreshFoods,485,Credit Card
+548,107,QuickMart,467,UPI
+549,104,DailyGoods,486,Cash
+550,109,FreshFoods,468,Debit Card
+551,105,QuickMart,487,Credit Card
+552,110,DailyGoods,469,UPI
+553,103,FreshFoods,488,Cash
+554,106,QuickMart,470,Debit Card
+555,101,DailyGoods,489,Credit Card
+556,108,FreshFoods,471,UPI
+557,102,QuickMart,490,Cash
+558,107,DailyGoods,472,Debit Card
+559,104,FreshFoods,491,Credit Card
+560,109,QuickMart,473,UPI
+561,105,DailyGoods,492,Cash
+562,110,FreshFoods,474,Debit Card
+563,103,QuickMart,493,Credit Card
+564,106,DailyGoods,475,UPI
+565,101,FreshFoods,494,Cash
+566,108,QuickMart,476,Debit Card
+567,102,DailyGoods,495,Credit Card
+568,107,FreshFoods,477,UPI
+569,104,QuickMart,496,Cash
+570,109,DailyGoods,478,Debit Card
+571,105,FreshFoods,497,Credit Card
+572,110,QuickMart,479,UPI
+573,103,DailyGoods,498,Cash
+574,106,FreshFoods,480,Debit Card
+575,101,QuickMart,499,Credit Card
+576,108,DailyGoods,481,UPI
+577,102,FreshFoods,500,Cash
+578,107,QuickMart,482,Debit Card
+579,104,DailyGoods,501,Credit Card
+580,109,FreshFoods,483,UPI
+581,105,QuickMart,502,Cash
+582,110,DailyGoods,484,Debit Card
+583,103,FreshFoods,503,Credit Card
+584,106,QuickMart,485,UPI
+585,101,DailyGoods,504,Cash
+586,108,FreshFoods,486,Debit Card
+587,102,QuickMart,505,Credit Card
+588,107,DailyGoods,487,UPI
+589,104,FreshFoods,506,Cash
+590,109,QuickMart,488,Debit Card
+591,105,DailyGoods,507,Credit Card
+592,110,FreshFoods,489,UPI
+593,103,QuickMart,508,Cash
+594,106,DailyGoods,490,Debit Card
+595,101,FreshFoods,509,Credit Card
+596,108,QuickMart,491,UPI
+597,102,DailyGoods,510,Cash
+598,107,FreshFoods,492,Debit Card
+599,104,QuickMart,511,Credit Card
+600,109,DailyGoods,493,UPI
+601,105,FreshFoods,512,Cash
+602,110,QuickMart,494,Debit Card
+603,103,DailyGoods,513,Credit Card
+604,106,FreshFoods,495,UPI
+605,101,QuickMart,514,Cash
+606,108,DailyGoods,496,Debit Card
+607,102,FreshFoods,515,Credit Card
+608,107,QuickMart,497,UPI
+609,104,DailyGoods,516,Cash
+610,109,FreshFoods,498,Debit Card
+611,105,QuickMart,517,Credit Card
+612,110,DailyGoods,499,UPI
+613,103,FreshFoods,518,Cash
+614,106,QuickMart,500,Debit Card
+615,101,DailyGoods,519,Credit Card
+616,108,FreshFoods,501,UPI
+617,102,QuickMart,520,Cash
+618,107,DailyGoods,502,Debit Card
+619,104,FreshFoods,521,Credit Card
+620,109,QuickMart,503,UPI
+621,105,DailyGoods,522,Cash
+622,110,FreshFoods,504,Debit Card
+623,103,QuickMart,523,Credit Card
+624,106,DailyGoods,505,UPI
+625,101,FreshFoods,524,Cash
+626,108,QuickMart,506,Debit Card
+627,102,DailyGoods,525,Credit Card
+628,107,FreshFoods,507,UPI
+629,104,QuickMart,526,Cash
+630,109,DailyGoods,508,Debit Card
+631,105,FreshFoods,527,Credit Card
+632,110,QuickMart,509,UPI
+633,103,DailyGoods,528,Cash
+634,106,FreshFoods,510,Debit Card
+635,101,QuickMart,529,Credit Card
+636,108,DailyGoods,511,UPI
+637,102,FreshFoods,530,Cash
+638,107,QuickMart,512,Debit Card
+639,104,DailyGoods,531,Credit Card
+640,109,FreshFoods,513,UPI
+641,105,QuickMart,532,Cash
+642,110,DailyGoods,514,Debit Card
+643,103,FreshFoods,533,Credit Card
+644,106,QuickMart,515,UPI
+645,101,DailyGoods,534,Cash
+646,108,FreshFoods,516,Debit Card
+647,102,QuickMart,535,Credit Card
+648,107,DailyGoods,517,UPI
+649,104,FreshFoods,536,Cash
+650,109,QuickMart,518,Debit Card
+651,105,DailyGoods,537,Credit Card
+652,110,FreshFoods,519,UPI
+653,103,QuickMart,538,Cash
+654,106,DailyGoods,520,Debit Card
+655,101,FreshFoods,539,Credit Card
+656,108,QuickMart,521,UPI
+657,102,DailyGoods,540,Cash
+658,107,FreshFoods,522,Debit Card
+659,104,QuickMart,541,Credit Card
+660,109,DailyGoods,523,UPI
+661,105,FreshFoods,542,Cash
+662,110,QuickMart,524,Debit Card
+663,103,DailyGoods,543,Credit Card
+664,106,FreshFoods,525,UPI
+665,101,QuickMart,544,Cash
+666,108,DailyGoods,526,Debit Card
+667,102,FreshFoods,545,Credit Card
+668,107,QuickMart,527,UPI
+669,104,DailyGoods,546,Cash
+670,109,FreshFoods,528,Debit Card
+671,105,QuickMart,547,Credit Card
+672,110,DailyGoods,529,UPI
+673,103,FreshFoods,548,Cash
+674,106,QuickMart,530,Debit Card
+675,101,DailyGoods,549,Credit Card
+676,108,FreshFoods,531,UPI
+677,102,QuickMart,550,Cash
+678,107,DailyGoods,532,Debit Card
+679,104,FreshFoods,551,Credit Card
+680,109,QuickMart,533,UPI
+681,105,DailyGoods,552,Cash
+682,110,FreshFoods,534,Debit Card
+683,103,QuickMart,553,Credit Card
+684,106,DailyGoods,535,UPI
+685,101,FreshFoods,554,Cash
+686,108,QuickMart,536,Debit Card
+687,102,DailyGoods,555,Credit Card
+688,107,FreshFoods,537,UPI
+689,104,QuickMart,556,Cash
+690,109,DailyGoods,538,Debit Card
+691,105,FreshFoods,557,Credit Card
+692,110,QuickMart,539,UPI
+693,103,DailyGoods,558,Cash
+694,106,FreshFoods,540,Debit Card
+695,101,QuickMart,559,Credit Card
+696,108,DailyGoods,541,UPI
+697,102,FreshFoods,560,Cash
+698,107,QuickMart,542,Debit Card
+699,104,DailyGoods,561,Credit Card
+700,109,FreshFoods,543,UPI
+701,105,QuickMart,562,Cash
+702,110,DailyGoods,544,Debit Card
+703,103,FreshFoods,563,Credit Card
+704,106,QuickMart,545,UPI
+705,101,DailyGoods,564,Cash
+706,108,FreshFoods,546,Debit Card
+707,102,QuickMart,565,Credit Card
+708,107,DailyGoods,547,UPI
+709,104,FreshFoods,566,Cash
+710,109,QuickMart,548,Debit Card
+711,105,DailyGoods,567,Credit Card
+712,110,FreshFoods,549,UPI
+713,103,QuickMart,568,Cash
+714,106,DailyGoods,550,Debit Card
+715,101,FreshFoods,569,Credit Card
+716,108,QuickMart,551,UPI
+717,102,DailyGoods,570,Cash
+718,107,FreshFoods,552,Debit Card
+719,104,QuickMart,571,Credit Card
+720,109,DailyGoods,553,UPI
+721,105,FreshFoods,572,Cash
+722,110,QuickMart,554,Debit Card
+723,103,DailyGoods,573,Credit Card
+724,106,FreshFoods,555,UPI
+725,101,QuickMart,574,Cash
+726,108,DailyGoods,556,Debit Card
+727,102,FreshFoods,575,Credit Card
+728,107,QuickMart,557,UPI
+729,104,DailyGoods,576,Cash
+730,109,FreshFoods,558,Debit Card
+731,105,QuickMart,577,Credit Card
+732,110,DailyGoods,559,UPI
+733,103,FreshFoods,578,Cash
+734,106,QuickMart,560,Debit Card
+735,101,DailyGoods,579,Credit Card
+736,108,FreshFoods,561,UPI
+737,102,QuickMart,580,Cash
+738,107,DailyGoods,562,Debit Card
+739,104,FreshFoods,581,Credit Card
+740,109,QuickMart,563,UPI
+741,105,DailyGoods,582,Cash
+742,110,FreshFoods,564,Debit Card
+743,103,QuickMart,583,Credit Card
+744,106,DailyGoods,565,UPI
+745,101,FreshFoods,584,Cash
+746,108,QuickMart,566,Debit Card
+747,102,DailyGoods,585,Credit Card
+748,107,FreshFoods,567,UPI
+749,104,QuickMart,586,Cash
+750,109,DailyGoods,568,Debit Card
+751,105,FreshFoods,587,Credit Card
+752,110,QuickMart,569,UPI
+753,103,DailyGoods,588,Cash
+754,106,FreshFoods,570,Debit Card
+755,101,QuickMart,589,Credit Card
+756,108,DailyGoods,571,UPI
+757,102,FreshFoods,590,Cash
+758,107,QuickMart,572,Debit Card
+759,104,DailyGoods,591,Credit Card
+760,109,FreshFoods,573,UPI
+761,105,QuickMart,592,Cash
+762,110,DailyGoods,574,Debit Card
+763,103,FreshFoods,593,Credit Card
+764,106,QuickMart,575,UPI
+765,101,DailyGoods,594,Cash
+766,108,FreshFoods,576,Debit Card
+767,102,QuickMart,595,Credit Card
+768,107,DailyGoods,577,UPI
+769,104,FreshFoods,596,Cash
+770,109,QuickMart,578,Debit Card
+771,105,DailyGoods,597,Credit Card
+772,110,FreshFoods,579,UPI
+773,103,QuickMart,598,Cash
+774,106,DailyGoods,580,Debit Card
+775,101,FreshFoods,599,Credit Card
+776,108,QuickMart,581,UPI
+777,102,DailyGoods,600,Cash
+778,107,FreshFoods,582,Debit Card
+779,104,QuickMart,601,Credit Card
+780,109,DailyGoods,583,UPI
+781,105,FreshFoods,602,Cash
+782,110,QuickMart,584,Debit Card
+783,103,DailyGoods,603,Credit Card
+784,106,FreshFoods,585,UPI
+785,101,QuickMart,604,Cash
+786,108,DailyGoods,586,Debit Card
+787,102,FreshFoods,605,Credit Card
+788,107,QuickMart,587,UPI
+789,104,DailyGoods,606,Cash
+790,109,FreshFoods,588,Debit Card
+791,105,QuickMart,607,Credit Card
+792,110,DailyGoods,589,UPI
+793,103,FreshFoods,608,Cash
+794,106,QuickMart,590,Debit Card
+795,101,DailyGoods,609,Credit Card
+796,108,FreshFoods,591,UPI
+797,102,QuickMart,610,Cash
+798,107,DailyGoods,592,Debit Card
+799,104,FreshFoods,611,Credit Card
+800,109,QuickMart,593,UPI
+801,105,DailyGoods,612,Cash
+802,110,FreshFoods,594,Debit Card
+803,103,QuickMart,613,Credit Card
+804,106,DailyGoods,595,UPI
+805,101,FreshFoods,614,Cash
+806,108,QuickMart,596,Debit Card
+807,102,DailyGoods,615,Credit Card
+808,107,FreshFoods,597,UPI
+809,104,QuickMart,616,Cash
+810,109,DailyGoods,598,Debit Card
+811,105,FreshFoods,617,Credit Card
+812,110,QuickMart,599,UPI
+813,103,DailyGoods,618,Cash
+814,106,FreshFoods,600,Debit Card
+815,101,QuickMart,619,Credit Card
+816,108,DailyGoods,601,UPI
+817,102,FreshFoods,620,Cash
+818,107,QuickMart,602,Debit Card
+819,104,DailyGoods,621,Credit Card
+820,109,FreshFoods,603,UPI
+821,105,QuickMart,622,Cash
+822,110,DailyGoods,604,Debit Card
+823,103,FreshFoods,623,Credit Card
+824,106,QuickMart,605,UPI
+825,101,DailyGoods,624,Cash
+826,108,FreshFoods,606,Debit Card
+827,102,QuickMart,625,Credit Card
+828,107,DailyGoods,607,UPI
+829,104,FreshFoods,626,Cash
+830,109,QuickMart,608,Debit Card
+831,105,DailyGoods,627,Credit Card
+832,110,FreshFoods,609,UPI
+833,103,QuickMart,628,Cash
+834,106,DailyGoods,610,Debit Card
+835,101,FreshFoods,629,Credit Card
+836,108,QuickMart,611,UPI
+837,102,DailyGoods,630,Cash
+838,107,FreshFoods,612,Debit Card
+839,104,QuickMart,631,Credit Card
+840,109,DailyGoods,613,UPI
+841,105,FreshFoods,632,Cash
+842,110,QuickMart,614,Debit Card
+843,103,DailyGoods,633,Credit Card
+844,106,FreshFoods,615,UPI
+845,101,QuickMart,634,Cash
+846,108,DailyGoods,616,Debit Card
+847,102,FreshFoods,635,Credit Card
+848,107,QuickMart,617,UPI
+849,104,DailyGoods,636,Cash
+850,109,FreshFoods,618,Debit Card
+851,105,QuickMart,637,Credit Card
+852,110,DailyGoods,619,UPI
+853,103,FreshFoods,638,Cash
+854,106,QuickMart,620,Debit Card
+855,101,DailyGoods,639,Credit Card
+856,108,FreshFoods,621,UPI
+857,102,QuickMart,640,Cash
+858,107,DailyGoods,622,Debit Card
+859,104,FreshFoods,641,Credit Card
+860,109,QuickMart,623,UPI
+861,105,DailyGoods,642,Cash
+862,110,FreshFoods,624,Debit Card
+863,103,QuickMart,643,Credit Card
+864,106,DailyGoods,625,UPI
+865,101,FreshFoods,644,Cash
+866,108,QuickMart,626,Debit Card
+867,102,DailyGoods,645,Credit Card
+868,107,FreshFoods,627,UPI
+869,104,QuickMart,646,Cash
+870,109,DailyGoods,628,Debit Card
+871,105,FreshFoods,647,Credit Card
+872,110,QuickMart,629,UPI
+873,103,DailyGoods,648,Cash
+874,106,FreshFoods,630,Debit Card
+875,101,QuickMart,649,Credit Card
+876,108,DailyGoods,631,UPI
+877,102,FreshFoods,650,Cash
+878,107,QuickMart,632,Debit Card
+879,104,DailyGoods,651,Credit Card
+880,109,FreshFoods,633,UPI
+881,105,QuickMart,652,Cash
+882,110,DailyGoods,634,Debit Card
+883,103,FreshFoods,653,Credit Card
+884,106,QuickMart,635,UPI
+885,101,DailyGoods,654,Cash
+886,108,FreshFoods,636,Debit Card
+887,102,QuickMart,655,Credit Card
+888,107,DailyGoods,637,UPI
+889,104,FreshFoods,656,Cash
+890,109,QuickMart,638,Debit Card
+891,105,DailyGoods,657,Credit Card
+892,110,FreshFoods,639,UPI
+893,103,QuickMart,658,Cash
+894,106,DailyGoods,640,Debit Card
+895,101,FreshFoods,659,Credit Card
+896,108,QuickMart,641,UPI
+897,102,DailyGoods,660,Cash
+898,107,FreshFoods,642,Debit Card
+899,104,QuickMart,661,Credit Card
+900,109,DailyGoods,643,UPI
